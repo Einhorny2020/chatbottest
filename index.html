@@ -1,0 +1,1687 @@
+<!DOCTYPE html>
+
+<!-- saved from url=(0232)https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/c9baeb70-1cc9-11ea-a659-0242ac180002/chapter/125803 -->
+<html lang="fr"><head><meta content="text/html; charset=utf-8" http-equiv="Content-Type"/>
+<meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport"/>
+<title>Installation et configuration de son environnement de travail - Nellapp</title>
+<link href="https://e-learning.nellapp.com/build/common/favicon.7705eefd.png" rel="shortcut icon"/>
+<link crossorigin="anonymous" href="./Installation et configuration de son environnement de travail - Nellapp_files/styles.b4afa650.css" integrity="sha384-7ypnpIn3NqJuB8XfH+jtWujrblHfQXH5D7gwoFomhQ6bEoQOLqE9LdqycSlCTtxw" rel="stylesheet"/>
+<style>.swal2-popup.swal2-toast{box-sizing:border-box;grid-column:1/4 !important;grid-row:1/4 !important;grid-template-columns:min-content auto min-content;padding:1em;overflow-y:hidden;background:#fff;box-shadow:0 0 1px rgba(0,0,0,.075),0 1px 2px rgba(0,0,0,.075),1px 2px 4px rgba(0,0,0,.075),1px 3px 8px rgba(0,0,0,.075),2px 4px 16px rgba(0,0,0,.075);pointer-events:all}.swal2-popup.swal2-toast>*{grid-column:2}.swal2-popup.swal2-toast .swal2-title{margin:.5em 1em;padding:0;font-size:1em;text-align:initial}.swal2-popup.swal2-toast .swal2-loading{justify-content:center}.swal2-popup.swal2-toast .swal2-input{height:2em;margin:.5em;font-size:1em}.swal2-popup.swal2-toast .swal2-validation-message{font-size:1em}.swal2-popup.swal2-toast .swal2-footer{margin:.5em 0 0;padding:.5em 0 0;font-size:.8em}.swal2-popup.swal2-toast .swal2-close{grid-column:3/3;grid-row:1/99;align-self:center;width:.8em;height:.8em;margin:0;font-size:2em}.swal2-popup.swal2-toast .swal2-html-container{margin:.5em 1em;padding:0;overflow:initial;font-size:1em;text-align:initial}.swal2-popup.swal2-toast .swal2-html-container:empty{padding:0}.swal2-popup.swal2-toast .swal2-loader{grid-column:1;grid-row:1/99;align-self:center;width:2em;height:2em;margin:.25em}.swal2-popup.swal2-toast .swal2-icon{grid-column:1;grid-row:1/99;align-self:center;width:2em;min-width:2em;height:2em;margin:0 .5em 0 0}.swal2-popup.swal2-toast .swal2-icon .swal2-icon-content{display:flex;align-items:center;font-size:1.8em;font-weight:bold}.swal2-popup.swal2-toast .swal2-icon.swal2-success .swal2-success-ring{width:2em;height:2em}.swal2-popup.swal2-toast .swal2-icon.swal2-error [class^=swal2-x-mark-line]{top:.875em;width:1.375em}.swal2-popup.swal2-toast .swal2-icon.swal2-error [class^=swal2-x-mark-line][class$=left]{left:.3125em}.swal2-popup.swal2-toast .swal2-icon.swal2-error [class^=swal2-x-mark-line][class$=right]{right:.3125em}.swal2-popup.swal2-toast .swal2-actions{justify-content:flex-start;height:auto;margin:0;margin-top:.5em;padding:0 .5em}.swal2-popup.swal2-toast .swal2-styled{margin:.25em .5em;padding:.4em .6em;font-size:1em}.swal2-popup.swal2-toast .swal2-success{border-color:#a5dc86}.swal2-popup.swal2-toast .swal2-success [class^=swal2-success-circular-line]{position:absolute;width:1.6em;height:3em;transform:rotate(45deg);border-radius:50%}.swal2-popup.swal2-toast .swal2-success [class^=swal2-success-circular-line][class$=left]{top:-0.8em;left:-0.5em;transform:rotate(-45deg);transform-origin:2em 2em;border-radius:4em 0 0 4em}.swal2-popup.swal2-toast .swal2-success [class^=swal2-success-circular-line][class$=right]{top:-0.25em;left:.9375em;transform-origin:0 1.5em;border-radius:0 4em 4em 0}.swal2-popup.swal2-toast .swal2-success .swal2-success-ring{width:2em;height:2em}.swal2-popup.swal2-toast .swal2-success .swal2-success-fix{top:0;left:.4375em;width:.4375em;height:2.6875em}.swal2-popup.swal2-toast .swal2-success [class^=swal2-success-line]{height:.3125em}.swal2-popup.swal2-toast .swal2-success [class^=swal2-success-line][class$=tip]{top:1.125em;left:.1875em;width:.75em}.swal2-popup.swal2-toast .swal2-success [class^=swal2-success-line][class$=long]{top:.9375em;right:.1875em;width:1.375em}.swal2-popup.swal2-toast .swal2-success.swal2-icon-show .swal2-success-line-tip{animation:swal2-toast-animate-success-line-tip .75s}.swal2-popup.swal2-toast .swal2-success.swal2-icon-show .swal2-success-line-long{animation:swal2-toast-animate-success-line-long .75s}.swal2-popup.swal2-toast.swal2-show{animation:swal2-toast-show .5s}.swal2-popup.swal2-toast.swal2-hide{animation:swal2-toast-hide .1s forwards}div:where(.swal2-container){display:grid;position:fixed;z-index:1060;inset:0;box-sizing:border-box;grid-template-areas:"top-start     top            top-end" "center-start  center         center-end" "bottom-start  bottom-center  bottom-end";grid-template-rows:minmax(min-content, auto) minmax(min-content, auto) minmax(min-content, auto);height:100%;padding:.625em;overflow-x:hidden;transition:background-color .1s;-webkit-overflow-scrolling:touch}div:where(.swal2-container).swal2-backdrop-show,div:where(.swal2-container).swal2-noanimation{background:rgba(0,0,0,.4)}div:where(.swal2-container).swal2-backdrop-hide{background:rgba(0,0,0,0) !important}div:where(.swal2-container).swal2-top-start,div:where(.swal2-container).swal2-center-start,div:where(.swal2-container).swal2-bottom-start{grid-template-columns:minmax(0, 1fr) auto auto}div:where(.swal2-container).swal2-top,div:where(.swal2-container).swal2-center,div:where(.swal2-container).swal2-bottom{grid-template-columns:auto minmax(0, 1fr) auto}div:where(.swal2-container).swal2-top-end,div:where(.swal2-container).swal2-center-end,div:where(.swal2-container).swal2-bottom-end{grid-template-columns:auto auto minmax(0, 1fr)}div:where(.swal2-container).swal2-top-start>.swal2-popup{align-self:start}div:where(.swal2-container).swal2-top>.swal2-popup{grid-column:2;align-self:start;justify-self:center}div:where(.swal2-container).swal2-top-end>.swal2-popup,div:where(.swal2-container).swal2-top-right>.swal2-popup{grid-column:3;align-self:start;justify-self:end}div:where(.swal2-container).swal2-center-start>.swal2-popup,div:where(.swal2-container).swal2-center-left>.swal2-popup{grid-row:2;align-self:center}div:where(.swal2-container).swal2-center>.swal2-popup{grid-column:2;grid-row:2;align-self:center;justify-self:center}div:where(.swal2-container).swal2-center-end>.swal2-popup,div:where(.swal2-container).swal2-center-right>.swal2-popup{grid-column:3;grid-row:2;align-self:center;justify-self:end}div:where(.swal2-container).swal2-bottom-start>.swal2-popup,div:where(.swal2-container).swal2-bottom-left>.swal2-popup{grid-column:1;grid-row:3;align-self:end}div:where(.swal2-container).swal2-bottom>.swal2-popup{grid-column:2;grid-row:3;justify-self:center;align-self:end}div:where(.swal2-container).swal2-bottom-end>.swal2-popup,div:where(.swal2-container).swal2-bottom-right>.swal2-popup{grid-column:3;grid-row:3;align-self:end;justify-self:end}div:where(.swal2-container).swal2-grow-row>.swal2-popup,div:where(.swal2-container).swal2-grow-fullscreen>.swal2-popup{grid-column:1/4;width:100%}div:where(.swal2-container).swal2-grow-column>.swal2-popup,div:where(.swal2-container).swal2-grow-fullscreen>.swal2-popup{grid-row:1/4;align-self:stretch}div:where(.swal2-container).swal2-no-transition{transition:none !important}div:where(.swal2-container) div:where(.swal2-popup){display:none;position:relative;box-sizing:border-box;grid-template-columns:minmax(0, 100%);width:32em;max-width:100%;padding:0 0 1.25em;border:none;border-radius:5px;background:#fff;color:#545454;font-family:inherit;font-size:1rem}div:where(.swal2-container) div:where(.swal2-popup):focus{outline:none}div:where(.swal2-container) div:where(.swal2-popup).swal2-loading{overflow-y:hidden}div:where(.swal2-container) h2:where(.swal2-title){position:relative;max-width:100%;margin:0;padding:.8em 1em 0;color:inherit;font-size:1.875em;font-weight:600;text-align:center;text-transform:none;word-wrap:break-word}div:where(.swal2-container) div:where(.swal2-actions){display:flex;z-index:1;box-sizing:border-box;flex-wrap:wrap;align-items:center;justify-content:center;width:auto;margin:1.25em auto 0;padding:0}div:where(.swal2-container) div:where(.swal2-actions):not(.swal2-loading) .swal2-styled[disabled]{opacity:.4}div:where(.swal2-container) div:where(.swal2-actions):not(.swal2-loading) .swal2-styled:hover{background-image:linear-gradient(rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.1))}div:where(.swal2-container) div:where(.swal2-actions):not(.swal2-loading) .swal2-styled:active{background-image:linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2))}div:where(.swal2-container) div:where(.swal2-loader){display:none;align-items:center;justify-content:center;width:2.2em;height:2.2em;margin:0 1.875em;animation:swal2-rotate-loading 1.5s linear 0s infinite normal;border-width:.25em;border-style:solid;border-radius:100%;border-color:#2778c4 rgba(0,0,0,0) #2778c4 rgba(0,0,0,0)}div:where(.swal2-container) button:where(.swal2-styled){margin:.3125em;padding:.625em 1.1em;transition:box-shadow .1s;box-shadow:0 0 0 3px rgba(0,0,0,0);font-weight:500}div:where(.swal2-container) button:where(.swal2-styled):not([disabled]){cursor:pointer}div:where(.swal2-container) button:where(.swal2-styled).swal2-confirm{border:0;border-radius:.25em;background:initial;background-color:#7066e0;color:#fff;font-size:1em}div:where(.swal2-container) button:where(.swal2-styled).swal2-confirm:focus{box-shadow:0 0 0 3px rgba(112,102,224,.5)}div:where(.swal2-container) button:where(.swal2-styled).swal2-deny{border:0;border-radius:.25em;background:initial;background-color:#dc3741;color:#fff;font-size:1em}div:where(.swal2-container) button:where(.swal2-styled).swal2-deny:focus{box-shadow:0 0 0 3px rgba(220,55,65,.5)}div:where(.swal2-container) button:where(.swal2-styled).swal2-cancel{border:0;border-radius:.25em;background:initial;background-color:#6e7881;color:#fff;font-size:1em}div:where(.swal2-container) button:where(.swal2-styled).swal2-cancel:focus{box-shadow:0 0 0 3px rgba(110,120,129,.5)}div:where(.swal2-container) button:where(.swal2-styled).swal2-default-outline:focus{box-shadow:0 0 0 3px rgba(100,150,200,.5)}div:where(.swal2-container) button:where(.swal2-styled):focus{outline:none}div:where(.swal2-container) button:where(.swal2-styled)::-moz-focus-inner{border:0}div:where(.swal2-container) div:where(.swal2-footer){margin:1em 0 0;padding:1em 1em 0;border-top:1px solid #eee;color:inherit;font-size:1em;text-align:center}div:where(.swal2-container) .swal2-timer-progress-bar-container{position:absolute;right:0;bottom:0;left:0;grid-column:auto !important;overflow:hidden;border-bottom-right-radius:5px;border-bottom-left-radius:5px}div:where(.swal2-container) div:where(.swal2-timer-progress-bar){width:100%;height:.25em;background:rgba(0,0,0,.2)}div:where(.swal2-container) img:where(.swal2-image){max-width:100%;margin:2em auto 1em}div:where(.swal2-container) button:where(.swal2-close){z-index:2;align-items:center;justify-content:center;width:1.2em;height:1.2em;margin-top:0;margin-right:0;margin-bottom:-1.2em;padding:0;overflow:hidden;transition:color .1s,box-shadow .1s;border:none;border-radius:5px;background:rgba(0,0,0,0);color:#ccc;font-family:monospace;font-size:2.5em;cursor:pointer;justify-self:end}div:where(.swal2-container) button:where(.swal2-close):hover{transform:none;background:rgba(0,0,0,0);color:#f27474}div:where(.swal2-container) button:where(.swal2-close):focus{outline:none;box-shadow:inset 0 0 0 3px rgba(100,150,200,.5)}div:where(.swal2-container) button:where(.swal2-close)::-moz-focus-inner{border:0}div:where(.swal2-container) .swal2-html-container{z-index:1;justify-content:center;margin:1em 1.6em .3em;padding:0;overflow:auto;color:inherit;font-size:1.125em;font-weight:normal;line-height:normal;text-align:center;word-wrap:break-word;word-break:break-word}div:where(.swal2-container) input:where(.swal2-input),div:where(.swal2-container) input:where(.swal2-file),div:where(.swal2-container) textarea:where(.swal2-textarea),div:where(.swal2-container) select:where(.swal2-select),div:where(.swal2-container) div:where(.swal2-radio),div:where(.swal2-container) label:where(.swal2-checkbox){margin:1em 2em 3px}div:where(.swal2-container) input:where(.swal2-input),div:where(.swal2-container) input:where(.swal2-file),div:where(.swal2-container) textarea:where(.swal2-textarea){box-sizing:border-box;width:auto;transition:border-color .1s,box-shadow .1s;border:1px solid #d9d9d9;border-radius:.1875em;background:rgba(0,0,0,0);box-shadow:inset 0 1px 1px rgba(0,0,0,.06),0 0 0 3px rgba(0,0,0,0);color:inherit;font-size:1.125em}div:where(.swal2-container) input:where(.swal2-input).swal2-inputerror,div:where(.swal2-container) input:where(.swal2-file).swal2-inputerror,div:where(.swal2-container) textarea:where(.swal2-textarea).swal2-inputerror{border-color:#f27474 !important;box-shadow:0 0 2px #f27474 !important}div:where(.swal2-container) input:where(.swal2-input):focus,div:where(.swal2-container) input:where(.swal2-file):focus,div:where(.swal2-container) textarea:where(.swal2-textarea):focus{border:1px solid #b4dbed;outline:none;box-shadow:inset 0 1px 1px rgba(0,0,0,.06),0 0 0 3px rgba(100,150,200,.5)}div:where(.swal2-container) input:where(.swal2-input)::placeholder,div:where(.swal2-container) input:where(.swal2-file)::placeholder,div:where(.swal2-container) textarea:where(.swal2-textarea)::placeholder{color:#ccc}div:where(.swal2-container) .swal2-range{margin:1em 2em 3px;background:#fff}div:where(.swal2-container) .swal2-range input{width:80%}div:where(.swal2-container) .swal2-range output{width:20%;color:inherit;font-weight:600;text-align:center}div:where(.swal2-container) .swal2-range input,div:where(.swal2-container) .swal2-range output{height:2.625em;padding:0;font-size:1.125em;line-height:2.625em}div:where(.swal2-container) .swal2-input{height:2.625em;padding:0 .75em}div:where(.swal2-container) .swal2-file{width:75%;margin-right:auto;margin-left:auto;background:rgba(0,0,0,0);font-size:1.125em}div:where(.swal2-container) .swal2-textarea{height:6.75em;padding:.75em}div:where(.swal2-container) .swal2-select{min-width:50%;max-width:100%;padding:.375em .625em;background:rgba(0,0,0,0);color:inherit;font-size:1.125em}div:where(.swal2-container) .swal2-radio,div:where(.swal2-container) .swal2-checkbox{align-items:center;justify-content:center;background:#fff;color:inherit}div:where(.swal2-container) .swal2-radio label,div:where(.swal2-container) .swal2-checkbox label{margin:0 .6em;font-size:1.125em}div:where(.swal2-container) .swal2-radio input,div:where(.swal2-container) .swal2-checkbox input{flex-shrink:0;margin:0 .4em}div:where(.swal2-container) label:where(.swal2-input-label){display:flex;justify-content:center;margin:1em auto 0}div:where(.swal2-container) div:where(.swal2-validation-message){align-items:center;justify-content:center;margin:1em 0 0;padding:.625em;overflow:hidden;background:#f0f0f0;color:#666;font-size:1em;font-weight:300}div:where(.swal2-container) div:where(.swal2-validation-message)::before{content:"!";display:inline-block;width:1.5em;min-width:1.5em;height:1.5em;margin:0 .625em;border-radius:50%;background-color:#f27474;color:#fff;font-weight:600;line-height:1.5em;text-align:center}div:where(.swal2-container) .swal2-progress-steps{flex-wrap:wrap;align-items:center;max-width:100%;margin:1.25em auto;padding:0;background:rgba(0,0,0,0);font-weight:600}div:where(.swal2-container) .swal2-progress-steps li{display:inline-block;position:relative}div:where(.swal2-container) .swal2-progress-steps .swal2-progress-step{z-index:20;flex-shrink:0;width:2em;height:2em;border-radius:2em;background:#2778c4;color:#fff;line-height:2em;text-align:center}div:where(.swal2-container) .swal2-progress-steps .swal2-progress-step.swal2-active-progress-step{background:#2778c4}div:where(.swal2-container) .swal2-progress-steps .swal2-progress-step.swal2-active-progress-step~.swal2-progress-step{background:#add8e6;color:#fff}div:where(.swal2-container) .swal2-progress-steps .swal2-progress-step.swal2-active-progress-step~.swal2-progress-step-line{background:#add8e6}div:where(.swal2-container) .swal2-progress-steps .swal2-progress-step-line{z-index:10;flex-shrink:0;width:2.5em;height:.4em;margin:0 -1px;background:#2778c4}div:where(.swal2-icon){position:relative;box-sizing:content-box;justify-content:center;width:5em;height:5em;margin:2.5em auto .6em;border:0.25em solid rgba(0,0,0,0);border-radius:50%;border-color:#000;font-family:inherit;line-height:5em;cursor:default;user-select:none}div:where(.swal2-icon) .swal2-icon-content{display:flex;align-items:center;font-size:3.75em}div:where(.swal2-icon).swal2-error{border-color:#f27474;color:#f27474}div:where(.swal2-icon).swal2-error .swal2-x-mark{position:relative;flex-grow:1}div:where(.swal2-icon).swal2-error [class^=swal2-x-mark-line]{display:block;position:absolute;top:2.3125em;width:2.9375em;height:.3125em;border-radius:.125em;background-color:#f27474}div:where(.swal2-icon).swal2-error [class^=swal2-x-mark-line][class$=left]{left:1.0625em;transform:rotate(45deg)}div:where(.swal2-icon).swal2-error [class^=swal2-x-mark-line][class$=right]{right:1em;transform:rotate(-45deg)}div:where(.swal2-icon).swal2-error.swal2-icon-show{animation:swal2-animate-error-icon .5s}div:where(.swal2-icon).swal2-error.swal2-icon-show .swal2-x-mark{animation:swal2-animate-error-x-mark .5s}div:where(.swal2-icon).swal2-warning{border-color:#facea8;color:#f8bb86}div:where(.swal2-icon).swal2-warning.swal2-icon-show{animation:swal2-animate-error-icon .5s}div:where(.swal2-icon).swal2-warning.swal2-icon-show .swal2-icon-content{animation:swal2-animate-i-mark .5s}div:where(.swal2-icon).swal2-info{border-color:#9de0f6;color:#3fc3ee}div:where(.swal2-icon).swal2-info.swal2-icon-show{animation:swal2-animate-error-icon .5s}div:where(.swal2-icon).swal2-info.swal2-icon-show .swal2-icon-content{animation:swal2-animate-i-mark .8s}div:where(.swal2-icon).swal2-question{border-color:#c9dae1;color:#87adbd}div:where(.swal2-icon).swal2-question.swal2-icon-show{animation:swal2-animate-error-icon .5s}div:where(.swal2-icon).swal2-question.swal2-icon-show .swal2-icon-content{animation:swal2-animate-question-mark .8s}div:where(.swal2-icon).swal2-success{border-color:#a5dc86;color:#a5dc86}div:where(.swal2-icon).swal2-success [class^=swal2-success-circular-line]{position:absolute;width:3.75em;height:7.5em;transform:rotate(45deg);border-radius:50%}div:where(.swal2-icon).swal2-success [class^=swal2-success-circular-line][class$=left]{top:-0.4375em;left:-2.0635em;transform:rotate(-45deg);transform-origin:3.75em 3.75em;border-radius:7.5em 0 0 7.5em}div:where(.swal2-icon).swal2-success [class^=swal2-success-circular-line][class$=right]{top:-0.6875em;left:1.875em;transform:rotate(-45deg);transform-origin:0 3.75em;border-radius:0 7.5em 7.5em 0}div:where(.swal2-icon).swal2-success .swal2-success-ring{position:absolute;z-index:2;top:-0.25em;left:-0.25em;box-sizing:content-box;width:100%;height:100%;border:.25em solid rgba(165,220,134,.3);border-radius:50%}div:where(.swal2-icon).swal2-success .swal2-success-fix{position:absolute;z-index:1;top:.5em;left:1.625em;width:.4375em;height:5.625em;transform:rotate(-45deg)}div:where(.swal2-icon).swal2-success [class^=swal2-success-line]{display:block;position:absolute;z-index:2;height:.3125em;border-radius:.125em;background-color:#a5dc86}div:where(.swal2-icon).swal2-success [class^=swal2-success-line][class$=tip]{top:2.875em;left:.8125em;width:1.5625em;transform:rotate(45deg)}div:where(.swal2-icon).swal2-success [class^=swal2-success-line][class$=long]{top:2.375em;right:.5em;width:2.9375em;transform:rotate(-45deg)}div:where(.swal2-icon).swal2-success.swal2-icon-show .swal2-success-line-tip{animation:swal2-animate-success-line-tip .75s}div:where(.swal2-icon).swal2-success.swal2-icon-show .swal2-success-line-long{animation:swal2-animate-success-line-long .75s}div:where(.swal2-icon).swal2-success.swal2-icon-show .swal2-success-circular-line-right{animation:swal2-rotate-success-circular-line 4.25s ease-in}[class^=swal2]{-webkit-tap-highlight-color:rgba(0,0,0,0)}.swal2-show{animation:swal2-show .3s}.swal2-hide{animation:swal2-hide .15s forwards}.swal2-noanimation{transition:none}.swal2-scrollbar-measure{position:absolute;top:-9999px;width:50px;height:50px;overflow:scroll}.swal2-rtl .swal2-close{margin-right:initial;margin-left:0}.swal2-rtl .swal2-timer-progress-bar{right:0;left:auto}@keyframes swal2-toast-show{0%{transform:translateY(-0.625em) rotateZ(2deg)}33%{transform:translateY(0) rotateZ(-2deg)}66%{transform:translateY(0.3125em) rotateZ(2deg)}100%{transform:translateY(0) rotateZ(0deg)}}@keyframes swal2-toast-hide{100%{transform:rotateZ(1deg);opacity:0}}@keyframes swal2-toast-animate-success-line-tip{0%{top:.5625em;left:.0625em;width:0}54%{top:.125em;left:.125em;width:0}70%{top:.625em;left:-0.25em;width:1.625em}84%{top:1.0625em;left:.75em;width:.5em}100%{top:1.125em;left:.1875em;width:.75em}}@keyframes swal2-toast-animate-success-line-long{0%{top:1.625em;right:1.375em;width:0}65%{top:1.25em;right:.9375em;width:0}84%{top:.9375em;right:0;width:1.125em}100%{top:.9375em;right:.1875em;width:1.375em}}@keyframes swal2-show{0%{transform:scale(0.7)}45%{transform:scale(1.05)}80%{transform:scale(0.95)}100%{transform:scale(1)}}@keyframes swal2-hide{0%{transform:scale(1);opacity:1}100%{transform:scale(0.5);opacity:0}}@keyframes swal2-animate-success-line-tip{0%{top:1.1875em;left:.0625em;width:0}54%{top:1.0625em;left:.125em;width:0}70%{top:2.1875em;left:-0.375em;width:3.125em}84%{top:3em;left:1.3125em;width:1.0625em}100%{top:2.8125em;left:.8125em;width:1.5625em}}@keyframes swal2-animate-success-line-long{0%{top:3.375em;right:2.875em;width:0}65%{top:3.375em;right:2.875em;width:0}84%{top:2.1875em;right:0;width:3.4375em}100%{top:2.375em;right:.5em;width:2.9375em}}@keyframes swal2-rotate-success-circular-line{0%{transform:rotate(-45deg)}5%{transform:rotate(-45deg)}12%{transform:rotate(-405deg)}100%{transform:rotate(-405deg)}}@keyframes swal2-animate-error-x-mark{0%{margin-top:1.625em;transform:scale(0.4);opacity:0}50%{margin-top:1.625em;transform:scale(0.4);opacity:0}80%{margin-top:-0.375em;transform:scale(1.15)}100%{margin-top:0;transform:scale(1);opacity:1}}@keyframes swal2-animate-error-icon{0%{transform:rotateX(100deg);opacity:0}100%{transform:rotateX(0deg);opacity:1}}@keyframes swal2-rotate-loading{0%{transform:rotate(0deg)}100%{transform:rotate(360deg)}}@keyframes swal2-animate-question-mark{0%{transform:rotateY(-360deg)}100%{transform:rotateY(0)}}@keyframes swal2-animate-i-mark{0%{transform:rotateZ(45deg);opacity:0}25%{transform:rotateZ(-25deg);opacity:.4}50%{transform:rotateZ(15deg);opacity:.8}75%{transform:rotateZ(-5deg);opacity:1}100%{transform:rotateX(0);opacity:1}}body.swal2-shown:not(.swal2-no-backdrop):not(.swal2-toast-shown){overflow:hidden}body.swal2-height-auto{height:auto !important}body.swal2-no-backdrop .swal2-container{background-color:rgba(0,0,0,0) !important;pointer-events:none}body.swal2-no-backdrop .swal2-container .swal2-popup{pointer-events:all}body.swal2-no-backdrop .swal2-container .swal2-modal{box-shadow:0 0 10px rgba(0,0,0,.4)}@media print{body.swal2-shown:not(.swal2-no-backdrop):not(.swal2-toast-shown){overflow-y:scroll !important}body.swal2-shown:not(.swal2-no-backdrop):not(.swal2-toast-shown)>[aria-hidden=true]{display:none}body.swal2-shown:not(.swal2-no-backdrop):not(.swal2-toast-shown) .swal2-container{position:static !important}}body.swal2-toast-shown .swal2-container{box-sizing:border-box;width:360px;max-width:100%;background-color:rgba(0,0,0,0);pointer-events:none}body.swal2-toast-shown .swal2-container.swal2-top{inset:0 auto auto 50%;transform:translateX(-50%)}body.swal2-toast-shown .swal2-container.swal2-top-end,body.swal2-toast-shown .swal2-container.swal2-top-right{inset:0 0 auto auto}body.swal2-toast-shown .swal2-container.swal2-top-start,body.swal2-toast-shown .swal2-container.swal2-top-left{inset:0 auto auto 0}body.swal2-toast-shown .swal2-container.swal2-center-start,body.swal2-toast-shown .swal2-container.swal2-center-left{inset:50% auto auto 0;transform:translateY(-50%)}body.swal2-toast-shown .swal2-container.swal2-center{inset:50% auto auto 50%;transform:translate(-50%, -50%)}body.swal2-toast-shown .swal2-container.swal2-center-end,body.swal2-toast-shown .swal2-container.swal2-center-right{inset:50% 0 auto auto;transform:translateY(-50%)}body.swal2-toast-shown .swal2-container.swal2-bottom-start,body.swal2-toast-shown .swal2-container.swal2-bottom-left{inset:auto auto 0 0}body.swal2-toast-shown .swal2-container.swal2-bottom{inset:auto auto 0 50%;transform:translateX(-50%)}body.swal2-toast-shown .swal2-container.swal2-bottom-end,body.swal2-toast-shown .swal2-container.swal2-bottom-right{inset:auto 0 0 auto}</style><link href="/chatbot/chatbot.css" rel="stylesheet"/></head>
+<body class="progression chapter-view logged-in" id="page-training-lesson" style="font-family: 'Poppins';">
+<div data-last-connected-url="https://e-learning.nellapp.com/async/user/update_last_connected" id="last-connected"></div>
+<div class="inner-body">
+<header class="nellapp-header">
+<nav class="nellapp-header-wrapper">
+<div class="nellapp-header-up">
+<div class="nellapp-header-logo">
+<a class="header-brand" href="https://e-learning.nellapp.com/">
+<img alt="nellapp-logo" src="./Installation et configuration de son environnement de travail - Nellapp_files/nellapp-logo.svg"/>
+</a>
+</div>
+<div class="nellapp-header-center">
+<div class="search-form" id="global-search">
+<form action="https://e-learning.nellapp.com/search-form" method="get" name="nellapp_global_search" novalidate="novalidate">
+<div class="input-nav-content">
+<div class="row-thematics form-group bmd-form-group is-filled">
+<select class="d-none form-control" data-global-search-selektor="data-global-search-selektor" data-selektor="data-selektor" data-selektor-placeholder="Rechercher une formation" hidden="" id="nellapp_global_search_thematic" multiple="multiple" name="nellapp_global_search[thematic][]"><option value="1">Sanitaire et social</option><option value="2">Pédagogie / Insertion</option><option value="3">Commerce et vente</option><option value="4">Bureautique</option><option value="5">Finance et comptabilité</option><option value="6">Droit et fiscalité</option><option value="7">Secrétariat / Assistanat</option><option value="8">Management et gestion de projet</option><option value="9">Ressources humaines et paie</option><option value="10">BTP</option><option value="11">Immobilier</option><option value="12">Import / Export</option><option value="13">Informatique</option></select><div class="selektor">
+<div class="selektor-zone" data-selektor-item-collection="">
+<input class="selektor-filter" data-selektor-input="" placeholder="Rechercher une formation"/>
+</div>
+<div class="selektor-virtual-collection-wrapper" data-selektor-virtual-collection-wrapper="">
+<ul class="selektor-virtual-collection" data-selektor-virtual-collection=""></ul>
+<div class="selektor-virtual-loading" data-selektor-virtual-loading="" hidden=""></div>
+<ul class="selektor-virtual-collection"></ul></div>
+</div></div>
+</div>
+<input id="nellapp_global_search_name" name="nellapp_global_search[name]" type="hidden"/></form>
+</div>
+</div>
+<div class="nellapp-header-actions">
+<ul>
+<li>
+<div class="notification-nav-module">
+<button aria-expanded="false" class="notification-btn header-action" data-auto-close="outside" data-toggle="dropdown" id="notification-btn">
+<i class="far fa-bell"></i>
+</button>
+<div aria-labelledby="notification-btn" class="dropdown-menu dropdown-menu-right">
+<div class="notifications-container">
+<div class="notifications-list-content">
+<div class="notifications-list-content-title">
+<p class="text-primary-color">Notifications</p>
+<a class="btn text-primary-color" href="https://e-learning.nellapp.com/notification/see_all" title="Tout marquer comme lu">
+<strong>(0)</strong>
+</a>
+</div>
+<ul class="notification-list">
+<li>
+<a class="notification-link consulted" href="https://e-learning.nellapp.com/notification/update/37754">
+<div class="notification-type">
+<i class="notification-type mdi mdi-help"></i>
+</div>
+<div>
+<div class="notification-link-title">
+                        Vous avez reçu un nouveau cas pratique à corriger 
+                    </div>
+</div>
+</a>
+</li>
+</ul>
+<a class="more-notification more-notification-fix" data-page="1" href="https://e-learning.nellapp.com/notifications">
+        Voir plus
+    </a>
+</div>
+</div>
+</div>
+</div>
+</li>
+<li>
+<div class="chat-notification-container">
+<button aria-expanded="false" aria-haspopup="true" class="btn-chat-notification header-action" data-auto-close="outside" data-btn-chat-notification="" data-controller-new-path="/nellapp/global/async/chat_notification/new" data-controller-path="/nellapp/global/async/chat_notification" data-logic="true" data-toggle="dropdown" id="chat-notification-btn">
+<i class="far fa-comment-alt"></i>
+<span class="has-notification">
+<i class="fas fa-lightbulb-on"></i>
+</span>
+</button>
+<div aria-labelledby="chat-notification-btn" class="dropdown-menu dropdown-menu-right">
+<ul class="window-chat-notification" data-window-chat-notification=""><p class="no-chat-notif">Pas de nouvelle notification</p></ul>
+</div>
+</div>
+</li>
+<li>
+<div class="account-drop-container">
+<button aria-expanded="false" aria-haspopup="true" class="dropdown-toggle header-action" data-toggle="dropdown" id="account-dropdown" type="button">
+<span class="default-avatar" title="Jeremie Einhorny">
+                                    J
+                        </span>
+<div class="user-dropdown-infos">
+<span class="user-dropdown-name">
+                Jeremie Einhorny
+            </span>
+<span class="user-dropdown-email">
+                einhornyjeremie@gmail.com
+            </span>
+</div>
+<i class="far fa-chevron-down"></i>
+</button>
+<div aria-labelledby="account-dropdown" class="dropdown-menu dropdown-menu-right">
+<div class="dropdown-menu-wrapper">
+<ul>
+<li>
+<a class="" href="https://account.nellapp.com/user/profile">
+<i class="fal fa-shapes"></i>Mes informations</a>
+</li>
+<li>
+<a class="" href="https://e-learning.nellapp.com/account/scholar/trainings/card">
+<i class="fal fa-user-graduate"></i>Formations</a>
+</li>
+<li>
+<a class="" href="https://nim.nellapp.com/">
+<i class="fal fa-comment-alt-lines"></i>Messagerie</a>
+</li>
+<li>
+<a class="" href="https://npm.nellapp.com/profile/my-planning">
+<i class="fal fa-calendar"></i>Agenda</a>
+</li>
+<li class="">
+<a class="" href="https://npm.nellapp.com/profile/signing">
+<i class="fal fa-calendar-check"></i>Emargements</a>
+</li>
+<li>
+<a class="" href="https://e-learning.nellapp.com/message/show">
+<i class="fal fa-comment-lines"></i>Mes commentaires</a>
+</li>
+<li>
+<a class="" href="https://e-learning.nellapp.com/mes-taches">
+<i class="fal fa-thumbtack"></i>Mes tâches</a>
+</li>
+</ul>
+<div class="user-menu-separator"></div>
+<ul>
+<li>
+<div class="account-drop-channel-item">
+<a class="flex-grow-1" href="https://e-learning.nellapp.com/channel/6f903ce4-8317-11eb-a275-0242ac140002">
+<div>
+<img alt="Nellapp logo" class="channel-avatar" src="./Installation et configuration de son environnement de travail - Nellapp_files/83a7a13c-3741-4eed-bae1-ce6d5d60498d.png"/>
+</div>
+<span>
+            Nellapp
+        </span>
+</a>
+<a class="" href="https://admin.nellapp.com/channels/6f903ce4-8317-11eb-a275-0242ac140002/index">
+<i class="fas fa-cog"></i>
+</a>
+</div>
+</li>
+<li>
+<div class="account-drop-channel-item">
+<a class="flex-grow-1" href="https://e-learning.nellapp.com/channel/e231122f-1f18-11e9-8180-00163e87308f">
+<div>
+<img alt="ADREC logo" class="channel-avatar" src="./Installation et configuration de son environnement de travail - Nellapp_files/logo-ADREC-67b5ee3d9e722.png"/>
+</div>
+<span>
+            ADREC
+        </span>
+</a>
+<a class="" href="https://admin.nellapp.com/channels/e231122f-1f18-11e9-8180-00163e87308f/index">
+<i class="fas fa-cog"></i>
+</a>
+</div>
+</li>
+</ul>
+<div class="user-menu-separator"></div>
+<ul>
+<li>
+<a class="" href="https://e-learning.nellapp.com/logout">Se déconnecter</a>
+</li>
+</ul>
+</div>
+</div>
+</div> </li>
+</ul>
+</div>
+</div>
+</nav>
+</header>
+<main class="" id="main">
+<div>
+<div class="buttom-menu d-md-none bottom-menu-style-mobile">
+<div class="d-flex justify-content-between align-items-center margin-12px" id="mobile-menu-button">
+<div>
+<div class="font-weight-bold font-size-14 mobile-summary-color">Sommaire</div>
+<div class="font-weight-bold font-size-14">Module : Introduction à l'informatique</div>
+</div>
+<div>
+<i class="fas fa-chevron-up mobile-chevron-color"></i>
+</div>
+</div>
+<div class="accordion-nellapp d-none bottom-menu-list-style-mobile" id="mobile-menu-lessons">
+<div class="accordion-nellapp-header" id="headingmobilea36e5a84-1cc9-11ea-a659-0242ac180002">
+<h5 class="mb-0">
+<button aria-controls="collapsemobilea36e5a84-1cc9-11ea-a659-0242ac180002" aria-expanded="false" class="btn-nellapp-accordion btn-nellapp-accordion-style bottom-menu-accordion-button-mobile" data-target="#collapsemobilea36e5a84-1cc9-11ea-a659-0242ac180002" data-toggle="collapse">
+<div class="d-flex justify-content-between align-items-center w-100 line-style">
+<div class="progress-circle">
+<div class="c100 p0 small green mr-3 me-3 font-size-20">
+<div class="slice">
+<div class="bar"></div>
+<div class="fill"></div>
+</div>
+</div>
+</div>
+<div class="d-flex justify-content-between align-items-center w-100">
+<div class="lesson-name">
+<span>Introduction matériels et systèmes d'exploitations</span>
+</div>
+<img alt="Open courses module" class="add-style" src="./Installation et configuration de son environnement de travail - Nellapp_files/icon-add.9a5bdffc.svg"/>
+</div>
+</div>
+</button>
+</h5>
+</div>
+<div class="collapse" id="collapsemobilea36e5a84-1cc9-11ea-a659-0242ac180002">
+<div class="card-body padding-075">
+<ul class="lesson-list p-0 m-0">
+<li class="progress-list">
+<div class="d-flex align-items-center ptb-5px">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/a36e5a84-1cc9-11ea-a659-0242ac180002">Sommaire</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex align-items-center ptb-5px">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/a36e5a84-1cc9-11ea-a659-0242ac180002/chapter/121677">Introduction aux environnements de développement</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex align-items-center ptb-5px">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/a36e5a84-1cc9-11ea-a659-0242ac180002/chapter/121679">Découverte de Visual Studio Code</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex align-items-center ptb-5px">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/a36e5a84-1cc9-11ea-a659-0242ac180002/chapter/121681">Découverte de Docker</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex align-items-center ptb-5px">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/a36e5a84-1cc9-11ea-a659-0242ac180002/chapter/121683">Découverte de VAGRANT</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex align-items-center ptb-5px">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/a36e5a84-1cc9-11ea-a659-0242ac180002/chapter/121685">Découverte des serveurs locaux (XAMPP, WAMP, MAMP)</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex align-items-center ptb-5px">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/a36e5a84-1cc9-11ea-a659-0242ac180002/chapter/121687">Découverte des outils de gestion de versions (GIT)</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex align-items-center ptb-5px">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/a36e5a84-1cc9-11ea-a659-0242ac180002/chapter/121689">Découverte de NODE.JS</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex align-items-center ptb-5px">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/a36e5a84-1cc9-11ea-a659-0242ac180002/chapter/121691">POINT FOCUS :  Découverte des conteneurs multi-services avec Docker</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex align-items-center ptb-5px">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/a36e5a84-1cc9-11ea-a659-0242ac180002/chapter/121693">EXERCICE : ÉVALUATION DES CONNAISSANCES THÉORIQUES</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex align-items-center ptb-5px">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/a36e5a84-1cc9-11ea-a659-0242ac180002/chapter/121695">CORRECTION</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex align-items-center ptb-5px">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/a36e5a84-1cc9-11ea-a659-0242ac180002/exercise/fee8cb29-d1b8-11ef-9ab9-0242c0a83005">QCM : "INTRODUCTION MATÉRIELS ET SYSTÈMES D'EXPLOITATION"</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex justify-content-center align-items-center ptb-5px w-100">
+<div class="circle-icon-done review">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/a36e5a84-1cc9-11ea-a659-0242ac180002/review">Donnez votre avis !</a>
+</div>
+</li>
+</ul>
+</div>
+</div>
+<div class="accordion-nellapp-header" id="headingmobilec9baeb70-1cc9-11ea-a659-0242ac180002" style="padding-top: 4px">
+<h5 class="mb-0">
+<button aria-controls="collapsemobilec9baeb70-1cc9-11ea-a659-0242ac180002" aria-expanded="true" class="btn-nellapp-accordion btn-nellapp-accordion-style bottom-menu-accordion-button-mobile" data-target="#collapsemobilec9baeb70-1cc9-11ea-a659-0242ac180002" data-toggle="collapse">
+<div class="d-flex justify-content-between align-items-center w-100 line-style">
+<div class="progress-circle">
+<div class="c100 p0 small green mr-3 me-3 font-size-20">
+<div class="slice">
+<div class="bar"></div>
+<div class="fill"></div>
+</div>
+</div>
+</div>
+<div class="d-flex justify-content-between align-items-center w-100">
+<div class="lesson-name">
+<span>Installation et configuration de son environnement de travail</span>
+</div>
+<img alt="Open courses module" class="add-style" src="./Installation et configuration de son environnement de travail - Nellapp_files/icon-add.9a5bdffc.svg"/>
+</div>
+</div>
+</button>
+</h5>
+</div>
+<div class="collapse show" id="collapsemobilec9baeb70-1cc9-11ea-a659-0242ac180002">
+<div class="card-body padding-075">
+<ul class="lesson-list p-0 m-0">
+<li class="progress-list">
+<div class="d-flex align-items-center ptb-5px">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/c9baeb70-1cc9-11ea-a659-0242ac180002">Sommaire</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex align-items-center ptb-5px">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/c9baeb70-1cc9-11ea-a659-0242ac180002/chapter/125799">Installation et configuration de Visual Studio Code</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex align-items-center ptb-5px">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/c9baeb70-1cc9-11ea-a659-0242ac180002/chapter/125801">Installation de Docker sur différentes plateformes</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex align-items-center ptb-5px">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item active" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/c9baeb70-1cc9-11ea-a659-0242ac180002/chapter/125803">Configuration de Docker Compose</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex align-items-center ptb-5px">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/c9baeb70-1cc9-11ea-a659-0242ac180002/chapter/125805">Installation et configuration de Vagrant</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex align-items-center ptb-5px">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/c9baeb70-1cc9-11ea-a659-0242ac180002/chapter/125807">Configuration réseau avec Vagrant</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex align-items-center ptb-5px">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/c9baeb70-1cc9-11ea-a659-0242ac180002/chapter/125809">Installation et configuration de XAMPP ou WAMP</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex align-items-center ptb-5px">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/c9baeb70-1cc9-11ea-a659-0242ac180002/chapter/125811">Installation et configuration de GIT</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex align-items-center ptb-5px">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/c9baeb70-1cc9-11ea-a659-0242ac180002/chapter/125813">Installation et configuration de NODE.JS</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex align-items-center ptb-5px">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/c9baeb70-1cc9-11ea-a659-0242ac180002/chapter/125815">Installation et configuration de TypeScript</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex align-items-center ptb-5px">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/c9baeb70-1cc9-11ea-a659-0242ac180002/chapter/125817">Installation et configuration de SCSS/SASS</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex align-items-center ptb-5px">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/c9baeb70-1cc9-11ea-a659-0242ac180002/chapter/125819">Conclusion</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex align-items-center ptb-5px">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/c9baeb70-1cc9-11ea-a659-0242ac180002/chapter/125821">Exercices</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex align-items-center ptb-5px">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/c9baeb70-1cc9-11ea-a659-0242ac180002/chapter/125823">Corrections des exercices</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex align-items-center ptb-5px">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/c9baeb70-1cc9-11ea-a659-0242ac180002/exercise/36aa9de7-d324-11ef-9ab9-0242c0a83005">QCM</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex justify-content-center align-items-center ptb-5px w-100">
+<div class="circle-icon-done review">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/c9baeb70-1cc9-11ea-a659-0242ac180002/review">Donnez votre avis !</a>
+</div>
+</li>
+</ul>
+</div>
+</div>
+<div class="accordion-nellapp-header" id="headingmobiledf10a40c-1cc9-11ea-a659-0242ac180002" style="padding-top: 4px">
+<h5 class="mb-0">
+<button aria-controls="collapsemobiledf10a40c-1cc9-11ea-a659-0242ac180002" aria-expanded="false" class="btn-nellapp-accordion btn-nellapp-accordion-style bottom-menu-accordion-button-mobile" data-target="#collapsemobiledf10a40c-1cc9-11ea-a659-0242ac180002" data-toggle="collapse">
+<div class="d-flex justify-content-between align-items-center w-100 line-style">
+<div class="progress-circle">
+<div class="c100 p0 small green mr-3 me-3 font-size-20">
+<div class="slice">
+<div class="bar"></div>
+<div class="fill"></div>
+</div>
+</div>
+</div>
+<div class="d-flex justify-content-between align-items-center w-100">
+<div class="lesson-name">
+<span>Création et gestion de son environnement de travail</span>
+</div>
+<img alt="Open courses module" class="add-style" src="./Installation et configuration de son environnement de travail - Nellapp_files/icon-add.9a5bdffc.svg"/>
+</div>
+</div>
+</button>
+</h5>
+</div>
+<div class="collapse" id="collapsemobiledf10a40c-1cc9-11ea-a659-0242ac180002">
+<div class="card-body padding-075">
+<ul class="lesson-list p-0 m-0">
+<li class="progress-list">
+<div class="d-flex align-items-center ptb-5px">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/df10a40c-1cc9-11ea-a659-0242ac180002">Sommaire</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex align-items-center ptb-5px">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/df10a40c-1cc9-11ea-a659-0242ac180002/chapter/125825">Utilisation des extensions dans Visual Studio Code</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex align-items-center ptb-5px">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/df10a40c-1cc9-11ea-a659-0242ac180002/chapter/125887">Création et gestion des conteneurs Docker</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex align-items-center ptb-5px">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/df10a40c-1cc9-11ea-a659-0242ac180002/chapter/125889">Création de machines virtuelles avec VAGRANT</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex align-items-center ptb-5px">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/df10a40c-1cc9-11ea-a659-0242ac180002/chapter/125891">Gestion des bases de données locales avec XAMPP ou WAMP</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex align-items-center ptb-5px">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/df10a40c-1cc9-11ea-a659-0242ac180002/chapter/126206">Création et gestion de branches GIT</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex align-items-center ptb-5px">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/df10a40c-1cc9-11ea-a659-0242ac180002/chapter/126251">Gestion des packages avec NPM</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex align-items-center ptb-5px">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/df10a40c-1cc9-11ea-a659-0242ac180002/chapter/126253">Création de fichiers de configuration TypeScript</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex align-items-center ptb-5px">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/df10a40c-1cc9-11ea-a659-0242ac180002/chapter/126255">Test de compatibilité entre outils</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex align-items-center ptb-5px">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/df10a40c-1cc9-11ea-a659-0242ac180002/chapter/126257">Optimisation des performances des environnements locaux</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex align-items-center ptb-5px">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/df10a40c-1cc9-11ea-a659-0242ac180002/chapter/126259">Conclusion</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex align-items-center ptb-5px">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/df10a40c-1cc9-11ea-a659-0242ac180002/chapter/126261">Exercices</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex align-items-center ptb-5px">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/df10a40c-1cc9-11ea-a659-0242ac180002/chapter/126263">Corrections des exercices</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex align-items-center ptb-5px">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/df10a40c-1cc9-11ea-a659-0242ac180002/exercise/64ba7840-d35c-11ef-9ab9-0242c0a83005">QCM</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex justify-content-center align-items-center ptb-5px w-100">
+<div class="circle-icon-done review">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/df10a40c-1cc9-11ea-a659-0242ac180002/review">Donnez votre avis !</a>
+</div>
+</li>
+</ul>
+</div>
+</div>
+<div class="accordion-nellapp-header" id="headingmobilea42c0bf0-c82b-11ea-8d8a-0242ac1c0003" style="padding-top: 4px">
+<h5 class="mb-0">
+<button aria-controls="collapsemobilea42c0bf0-c82b-11ea-8d8a-0242ac1c0003" aria-expanded="false" class="btn-nellapp-accordion btn-nellapp-accordion-style bottom-menu-accordion-button-mobile" data-target="#collapsemobilea42c0bf0-c82b-11ea-8d8a-0242ac1c0003" data-toggle="collapse">
+<div class="d-flex justify-content-between align-items-center w-100 line-style">
+<div class="progress-circle">
+<div class="c100 p0 small green mr-3 me-3 font-size-20">
+<div class="slice">
+<div class="bar"></div>
+<div class="fill"></div>
+</div>
+</div>
+</div>
+<div class="d-flex justify-content-between align-items-center w-100">
+<div class="lesson-name">
+<span>Introduction sécurité informatique et réseau</span>
+</div>
+<img alt="Open courses module" class="add-style" src="./Installation et configuration de son environnement de travail - Nellapp_files/icon-add.9a5bdffc.svg"/>
+</div>
+</div>
+</button>
+</h5>
+</div>
+<div class="collapse" id="collapsemobilea42c0bf0-c82b-11ea-8d8a-0242ac1c0003">
+<div class="card-body padding-075">
+<ul class="lesson-list p-0 m-0">
+<li class="progress-list">
+<div class="d-flex align-items-center ptb-5px">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/a42c0bf0-c82b-11ea-8d8a-0242ac1c0003">Sommaire</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex align-items-center ptb-5px">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/a42c0bf0-c82b-11ea-8d8a-0242ac1c0003/chapter/127440">Principes fondamentaux de la sécurité informatique</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex align-items-center ptb-5px">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/a42c0bf0-c82b-11ea-8d8a-0242ac1c0003/chapter/127442">Introduction aux réseaux informatique</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex align-items-center ptb-5px">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/a42c0bf0-c82b-11ea-8d8a-0242ac1c0003/chapter/127444">Notions de base en cryptographie</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex align-items-center ptb-5px">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/a42c0bf0-c82b-11ea-8d8a-0242ac1c0003/chapter/127446">Les principales vulnérabilités et attaques réseau</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex align-items-center ptb-5px">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/a42c0bf0-c82b-11ea-8d8a-0242ac1c0003/chapter/127448">Introduction aux outils de sécurité</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex align-items-center ptb-5px">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/a42c0bf0-c82b-11ea-8d8a-0242ac1c0003/chapter/127450">Configuration de base pour sécuriser un réseau local</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex align-items-center ptb-5px">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/a42c0bf0-c82b-11ea-8d8a-0242ac1c0003/chapter/127452">Introduction à TypeScript</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex align-items-center ptb-5px">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/a42c0bf0-c82b-11ea-8d8a-0242ac1c0003/chapter/127454">Conclusion</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex align-items-center ptb-5px">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/a42c0bf0-c82b-11ea-8d8a-0242ac1c0003/chapter/127456">Exercices</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex align-items-center ptb-5px">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/a42c0bf0-c82b-11ea-8d8a-0242ac1c0003/chapter/127458">Correction des exercices</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex align-items-center ptb-5px">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/a42c0bf0-c82b-11ea-8d8a-0242ac1c0003/exercise/630835fc-d415-11ef-9ab9-0242c0a83005">QCM</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex justify-content-center align-items-center ptb-5px w-100">
+<div class="circle-icon-done review">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/a42c0bf0-c82b-11ea-8d8a-0242ac1c0003/review">Donnez votre avis !</a>
+</div>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<div class="container pt-md-5 pb-md-5 pt-3 pb-3 summary-lesson font-size-14">
+<div class="row">
+<div class="col-md-9 col-12">
+<div>
+</div>
+<h2 class="font-weight-bold font-size-16px">Installation et configuration de son environnement de travail</h2>
+<h1 class="v2-title-big">Configuration de Docker Compose</h1>
+<div class="col-12 col-lg-6 d-flex justify-content-between p-0"> <div class="d-flex align-items-center"> <img alt="Count comments" class="star-space chapter-comment-logo" src="./Installation et configuration de son environnement de travail - Nellapp_files/icon-chat.ba48d800.svg"/>
+<div class="marks d-flex justify-content-center align-items-center">0</div>
+</div>
+<div class="d-flex justify-content-center align-items-center">Mis à jour le 25 juin 2025</div>
+</div>
+<div class="mt-4 lesson-content"><p style="text-align: justify;"><span style="font-weight: 400;"> <iframe allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="allowfullscreen" data-gtm-yt-inspected-8="true" frameborder="0" loading="lazy" src="./Installation et configuration de son environnement de travail - Nellapp_files/8425.html" style="display: block; width: 100%; aspect-ratio: 16/9; border: none; margin: 0;"></iframe> </span></p>
+<p style="text-align: justify;"><span style="font-weight: 400;">Docker Compose est un outil essentiel pour déployer et gérer des applications multiconteneurs. Il permet de définir et d’exécuter plusieurs conteneurs Docker à l’aide d’un simple fichier de configuration YAML. Ce chapitre vous guide pas à pas pour configurer Docker Compose, en présentant des cas pratiques et des exemples concrets pour maximiser votre productivité. Ce chapitre est utile dans la configuration d’un service web.</span></p>
+<p style="text-align: justify;"><span style="font-weight: 400;">En première partie nous vous montrerons sa configuration dans un espace sous NGINX, il n’est pas nécessaire pour la suite de la formation, mais il est important que vous le compreniez dans le cas où vous rencontriez ce système pendant votre stage ou vos premières années de développeur web. Plus tard dans la formation, vous serez assez aguerris pour revenir dans ce chapitre. En partie 2, nous utiliserons Python qui sera largement vu durant la formation.</span></p>
+<h4 style="text-align: justify;"><span style="font-size: 14pt;"><strong>PRÉREQUIS</strong></span></h4>
+<p style="text-align: justify;"><span style="font-weight: 400;">Avant de commencer, assurez-vous que :</span></p>
+<ul style="text-align: justify;">
+<li aria-level="1" style="font-weight: 400;"><span style="font-weight: 400;">Docker est installé et fonctionne correctement sur votre machine.</span></li>
+<li aria-level="1" style="font-weight: 400;"><span style="font-weight: 400;">Vous avez accès à une interface terminale ou à un invite de commandes.</span></li>
+<li aria-level="1" style="font-weight: 400;"><span style="font-weight: 400;">Vous possédez des fichiers ou applications à conteneuriser (par exemple : une application web, une base de données). Pour ce troisième point, nous le créerons ensemble dans ce chapitre.  </span></li>
+</ul>
+<h4 style="text-align: justify;"><span style="font-size: 14pt;"><strong>INSTALLATION DE DOCKER COMPOSE</strong></span></h4>
+<p><strong><img src="./Installation et configuration de son environnement de travail - Nellapp_files/d8cbfc1e-4191-4d17-aac6-60165455748b.png" width="25"/>Installation sous Windows et macOS</strong><strong><br/></strong><span style="font-weight: 400;"> Docker Compose est inclus par défaut avec Docker Desktop. Vous n’avez donc pas besoin d’effectuer une installation supplémentaire.</span></p>
+<p><span style="font-weight: 400;">Vérifiez la version en entrant la commande suivante :</span></p>
+<div class="p-3 mb-2 bg-dark text-white"><span style="font-weight: 400;">docker-compose --version</span></div>
+<div><strong><img src="./Installation et configuration de son environnement de travail - Nellapp_files/d8cbfc1e-4191-4d17-aac6-60165455748b.png" width="25"/>Installation sous Linux</strong><strong><br/></strong><span style="font-weight: 400;">Si vous utilisez une distribution Linux, installez Docker Compose avec les commandes suivantes :</span></div>
+<div class="p-3 mb-2 bg-dark text-white"><span style="font-weight: 400;">sudo curl -L "https://github.com/docker/compose/releases/download/$(curl -s https://api.github.com/repos/docker/compose/releases/latest | grep tag_name | cut -d '"' -f 4) /docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose</span></div>
+<div class="p-3 mb-2 bg-dark text-white"><span style="font-weight: 400;">sudo chmod +x /usr/local/bin/docker-compose</span></div>
+<div><span style="font-weight: 400;">Testez l'installation :</span></div>
+<div class="p-3 mb-2 bg-dark text-white"><span style="font-weight: 400;">docker-compose --version</span></div>
+<p style="text-align: justify;"> </p>
+<h4 style="text-align: justify;"><span style="font-size: 14pt;"><strong>PARTIE 1 : CRÉATION D'UN FICHIER </strong><strong>docker-compose.yml</strong></span></h4>
+<div><strong><img src="./Installation et configuration de son environnement de travail - Nellapp_files/d8cbfc1e-4191-4d17-aac6-60165455748b.png" width="25"/>Structure de base du fichier</strong><strong><br/></strong><span style="font-weight: 400;">Un fichier </span><span style="font-weight: 400;">docker-compose.yml</span><span style="font-weight: 400;"> contient la définition des services que vous souhaitez exécuter. Voici un exemple minimaliste :</span><span style="font-weight: 400;"><br/></span></div>
+<div class="p-3 mb-2 bg-dark text-white"><span style="font-weight: 400;">version: '3.8' # Version du schéma Docker Compose</span></div>
+<div class="p-3 mb-2 bg-dark text-white"><span style="font-weight: 400;">services: <br/></span><span style="font-weight: 400;">  web:<br/></span><span style="font-weight: 400;">    image: nginx:latest # Image officielle de NGINX<br/></span><span style="font-weight: 400;">    ports:<br/></span><span style="font-weight: 400;">      - "8080:80" # Expose le port 80 du conteneur sur le port 8080 de l'hôte<br/></span><span style="font-weight: 400;">    volumes:<br/></span><span style="font-weight: 400;">      - ./html:/usr/share/nginx/html # Monte un répertoire local vers le conteneur<br/></span><span style="font-weight: 400;">    networks:<br/></span><span style="font-weight: 400;">      - app-network # Connecte le conteneur au réseau partagé</span></div>
+<div class="p-3 mb-2 bg-dark text-white"><span style="font-weight: 400;">  database: <br/></span><span style="font-weight: 400;">    image: mysql:5.7 # Image officielle de MySQL<br/></span><span style="font-weight: 400;">    environment:<br/></span><span style="font-weight: 400;">      MYSQL_ROOT_PASSWORD: rootpass # Mot de passe root pour MySQL<br/></span><span style="font-weight: 400;">      MYSQL_DATABASE: exampledb # Crée une base de données nommée 'exampledb'<br/></span><span style="font-weight: 400;">      MYSQL_USER: user # Nom d'utilisateur MySQL<br/></span><span style="font-weight: 400;">      MYSQL_PASSWORD: userpass # Mot de passe pour l'utilisateur</span></div>
+<div class="p-3 mb-2 bg-dark text-white"><span style="font-weight: 400;">    ports:<br/></span><span style="font-weight: 400;">      - "3306:3306" # Expose le port MySQL<br/></span><span style="font-weight: 400;">    networks:<br/></span><span style="font-weight: 400;">      - app-network # Connecte le conteneur au réseau partagé</span></div>
+<div class="p-3 mb-2 bg-dark text-white"><span style="font-weight: 400;">networks: <br/></span><span style="font-weight: 400;">  app-network:<br/></span><span style="font-weight: 400;">    driver: bridge # Réseau de type bridge pour la communication entre conteneurs</span></div>
+<p><strong><img src="./Installation et configuration de son environnement de travail - Nellapp_files/d8cbfc1e-4191-4d17-aac6-60165455748b.png" width="25"/>Explication des sections principales</strong></p>
+<ul>
+<li aria-level="1"><strong><span style="font-weight: 400; color: #008000;">web</span><span style="font-weight: 400;"> :</span></strong>
+<ul>
+<li><span style="font-weight: 400;">Utilise l’image officielle NGINX.</span></li>
+</ul>
+</li>
+</ul>
+<ul>
+<li style="list-style-type: none;">
+<ul style="text-align: justify;">
+<li aria-level="2"><strong><span style="font-weight: 400;">Le répertoire local </span><span style="font-weight: 400; color: #008000;">./html</span><span style="font-weight: 400;"> (que vous créez) contient les fichiers HTML/CSS que NGINX servira.</span></strong></li>
+<li aria-level="2"><span style="font-weight: 400;">Expose le port 80 du conteneur sur le port 8080 de votre machine hôte.</span></li>
+</ul>
+</li>
+</ul>
+<ul>
+<li aria-level="1"><strong><span style="font-weight: 400; color: #008000;">database</span><span style="font-weight: 400;"> :</span></strong>
+<ul>
+<li><span style="font-weight: 400;">Utilise l’image officielle MySQL.</span></li>
+</ul>
+</li>
+</ul>
+<ul>
+<li style="list-style-type: none;">
+<ul style="text-align: justify;">
+<li aria-level="2"><strong><span style="font-weight: 400;">Configure des variables d’environnement pour initialiser un mot de passe root, une base de données (</span><span style="font-weight: 400; color: #008000;">exampledb</span><span style="font-weight: 400;">), un utilisateur et son mot de passe.</span></strong></li>
+<li aria-level="2"><span style="font-weight: 400;">Expose le port 3306, permettant une connexion avec des outils comme phpMyAdmin.</span></li>
+</ul>
+</li>
+</ul>
+<ul style="text-align: justify;">
+<li aria-level="1"><strong><span style="font-weight: 400;">networks</span><span style="font-weight: 400;"> :</span></strong></li>
+</ul>
+<ul>
+<li style="list-style-type: none;">
+<ul style="text-align: justify;">
+<li aria-level="2"><span style="font-weight: 400;">Définit un réseau commun (</span><span style="font-weight: 400; color: #008000;">app-network</span><span style="font-weight: 400;">) pour permettre la communication directe entre les services </span><span style="font-weight: 400; color: #008000;">web</span><span style="font-weight: 400;"> et </span><span style="font-weight: 400; color: #008000;">database</span><span style="font-weight: 400;">.</span></li>
+</ul>
+</li>
+</ul>
+<p><strong><img src="./Installation et configuration de son environnement de travail - Nellapp_files/d8cbfc1e-4191-4d17-aac6-60165455748b.png" width="25"/>Enregistrer le fichier</strong><strong><br/></strong></p>
+<ul>
+<li style="list-style-type: none;">
+<ul>
+<li aria-level="2" style="font-weight: 400;"><span style="font-weight: 400;">Créez un fichier texte nommé </span><span style="font-weight: 400;">docker-compose.yml</span><span style="font-weight: 400;"> à la racine de votre projet.</span></li>
+<li aria-level="2" style="font-weight: 400;"><span style="font-weight: 400;">Collez-y la configuration ci-dessus.</span></li>
+</ul>
+</li>
+</ul>
+<h3 style="text-align: justify;"><span style="font-size: 12pt;"><strong>Étapes pour tester ce fichier</strong></span></h3>
+<h4><span style="font-size: 12pt;"><strong><img src="./Installation et configuration de son environnement de travail - Nellapp_files/d8cbfc1e-4191-4d17-aac6-60165455748b.png" width="25"/>Préparer le répertoire local :</strong></span></h4>
+<ul style="text-align: justify;">
+<li aria-level="2">
+<h4><span style="font-size: 12pt;"><span style="font-weight: 400;">Créez un répertoire nommé </span><span style="font-weight: 400; color: #008000;">html</span><span style="font-weight: 400;"> et ajoutez-y un fichier </span><span style="font-weight: 400; color: #008000;">index.html</span><span style="font-weight: 400;"> :</span></span></h4>
+</li>
+</ul>
+<div class="p-3 mb-2 bg-dark text-white"><span style="font-weight: 400;">&lt;!DOCTYPE html&gt;<br/></span><span style="font-weight: 400;">&lt;html lang="en"&gt;<br/></span><span style="font-weight: 400;">&lt;head&gt;<br/></span><span style="font-weight: 400;">  &lt;meta charset="UTF-8"&gt;<br/></span><span style="font-weight: 400;">  &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;<br/></span><span style="font-weight: 400;">  &lt;title&gt;Hello Docker Compose&lt;/title&gt;<br/></span><span style="font-weight: 400;">&lt;/head&gt;<br/></span><span style="font-weight: 400;">&lt;body&gt;<br/></span><span style="font-weight: 400;">  &lt;h1&gt;Hello, Docker Compose!&lt;/h1&gt;<br/></span><span style="font-weight: 400;">&lt;/body&gt;<br/></span><span style="font-weight: 400;">&lt;/html&gt;</span></div>
+<h4><span style="font-size: 12pt;"><strong><img src="./Installation et configuration de son environnement de travail - Nellapp_files/d8cbfc1e-4191-4d17-aac6-60165455748b.png" width="25"/>Lancer Docker Compose :</strong></span></h4>
+<ul style="text-align: justify;">
+<li aria-level="2">
+<h4><span style="font-size: 12pt;"><span style="font-weight: 400;">Placez le fichier </span><span style="font-weight: 400; color: #008000;">docker-compose.yml</span><span style="font-weight: 400;"> à la racine du projet. </span></span></h4>
+</li>
+<li aria-level="2">
+<h4><span style="font-size: 12pt;">Dans un terminal, exécutez :</span></h4>
+</li>
+</ul>
+<div class="p-3 mb-2 bg-dark text-white"><span style="font-size: 12pt;"><span style="font-weight: 400;">docker-compose up</span></span></div>
+<h4><span style="font-size: 12pt;"><strong><img src="./Installation et configuration de son environnement de travail - Nellapp_files/d8cbfc1e-4191-4d17-aac6-60165455748b.png" width="25"/>Tester l'application :</strong></span></h4>
+<ol style="text-align: justify;">
+<ul>
+<li aria-level="2" style="font-weight: 400;">
+<h4><span style="font-weight: 400; font-size: 12pt;">Accédez à http://localhost:8080 pour voir la page servie par NGINX.</span></h4>
+</li>
+</ul>
+</ol>
+<h4 style="text-align: justify;"><span style="font-size: 14pt;"><strong>EXÉCUTION DES SERVICES AVEC DOCKER COMPOSE</strong></span></h4>
+<p><strong><img src="./Installation et configuration de son environnement de travail - Nellapp_files/d8cbfc1e-4191-4d17-aac6-60165455748b.png" width="25"/>Démarrer les services</strong><strong><br/></strong></p>
+<ul>
+<li><span style="font-weight: 400;">Ouvrez un terminal dans le répertoire contenant le fichier </span><span style="font-weight: 400; color: #008000;">docker-compose.yml</span><span style="font-weight: 400;">.</span></li>
+<li>Exécutez la commande suivante :</li>
+</ul>
+<div class="p-3 mb-2 bg-dark text-white"><span style="font-weight: 400;"> docker-compose up</span></div>
+<ul style="text-align: justify;">
+<li aria-level="2" style="font-weight: 400;"><span style="font-weight: 400;"> Cette commande :</span>
+<ul>
+<li aria-level="3" style="font-weight: 400;"><span style="font-weight: 400;">Télécharge les images manquantes.</span></li>
+<li aria-level="3" style="font-weight: 400;"><span style="font-weight: 400;">Lance les conteneurs spécifiés dans le fichier.</span></li>
+</ul>
+</li>
+</ul>
+<p><strong><img src="./Installation et configuration de son environnement de travail - Nellapp_files/d8cbfc1e-4191-4d17-aac6-60165455748b.png" width="25"/>Arrêter les services</strong><strong><br/></strong></p>
+<p style="text-align: justify;"><span style="font-weight: 400;">Utilisez la commande suivante pour arrêter et supprimer les conteneurs :</span><span style="font-weight: 400;"><br/></span></p>
+<div class="p-3 mb-2 bg-dark text-white"><span style="font-weight: 400;">docker-compose down</span><span style="font-weight: 400;"><br/></span></div>
+<p style="text-align: justify;"><strong>EXEMPLE : APPLICATION WEB AVEC BACKEND ET BASE DE DONNÉES</strong><strong><br/></strong></p>
+<div><span style="font-weight: 400;">Voici un exemple d’application comportant trois services :</span></div>
+<div class="p-3 mb-2 bg-dark text-white"><span style="font-weight: 400;"> version: '3.8'<br/></span><span style="font-weight: 400;">services:<br/></span><span style="font-weight: 400;">  frontend:<br/></span><span style="font-weight: 400;">    image: node:14<br/></span><span style="font-weight: 400;">    volumes:<br/></span><span style="font-weight: 400;">      - ./frontend:/app<br/></span><span style="font-weight: 400;">    working_dir: /app<br/></span><span style="font-weight: 400;">    command: "npm start"<br/></span><span style="font-weight: 400;">    ports:<br/></span><span style="font-weight: 400;">      - "3000:3000"<br/></span><span style="font-weight: 400;">  backend:<br/></span><span style="font-weight: 400;">    image: python:3.9<br/></span><span style="font-weight: 400;">    volumes:<br/></span><span style="font-weight: 400;">      - ./backend:/app<br/></span><span style="font-weight: 400;">    working_dir: /app<br/></span><span style="font-weight: 400;">    command: "python app.py"<br/></span><span style="font-weight: 400;">    ports:<br/></span><span style="font-weight: 400;">      - "5000:5000"<br/></span><span style="font-weight: 400;">  db:<br/></span><span style="font-weight: 400;">    image: postgres:13<br/></span><span style="font-weight: 400;">    environment:<br/></span><span style="font-weight: 400;">      POSTGRES_USER: user<br/></span><span style="font-weight: 400;">      POSTGRES_PASSWORD: password<br/></span><span style="font-weight: 400;">      POSTGRES_DB: exampledb</span></div>
+<ul style="text-align: justify;">
+<li aria-level="2" style="font-weight: 400;"><strong>frontend</strong><span style="font-weight: 400;"> : Service utilisant Node.js pour servir une interface utilisateur.</span></li>
+<li aria-level="2" style="font-weight: 400;"><strong>backend</strong><span style="font-weight: 400;"> : API Python communiquant avec le frontend.</span></li>
+<li aria-level="2" style="font-weight: 400;"><strong>db</strong><span style="font-weight: 400;"> : Base de données PostgreSQL.</span></li>
+</ul>
+<div><strong>Ajout d’un réseau</strong><strong><br/></strong><span style="font-weight: 400;">Pour permettre aux services de communiquer entre eux, Docker Compose crée automatiquement un réseau par défaut. Vous pouvez aussi définir un réseau personnalisé :</span></div>
+<div class="p-3 mb-2 bg-dark text-white"><span style="font-weight: 400;">networks:  <br/></span><span style="font-weight: 400;">  custom_network:<br/></span><span style="font-weight: 400;">    driver: bridge<br/></span><span style="font-weight: 400;">services:<br/></span><span style="font-weight: 400;">  app:<br/></span><span style="font-weight: 400;">    image: my-app<br/></span><span style="font-weight: 400;">    networks:<br/></span><span style="font-weight: 400;">      - custom_network</span></div>
+<p style="text-align: justify;"> </p>
+<h4 style="text-align: justify;"><span style="font-size: 14pt;"><strong>PARTIE 2 : UTILISER UN SERVEUR HTTP SIMPLE AVEC PYTHON</strong></span></h4>
+<h4 style="text-align: justify;"><span style="font-weight: 400; font-size: 12pt;">Si NGINX n'est pas disponible ou n'est pas nécessaire pour votre projet, vous pouvez remplacer le service web par un autre serveur ou une application adaptée à vos besoins. Voici quelques alternatives et exemples concrets </span></h4>
+<h4 style="text-align: justify;"><span style="font-weight: 400; font-size: 12pt;">Si votre application web est composée uniquement de fichiers statiques (HTML, CSS, JS), vous pouvez utiliser un serveur HTTP Python intégré.</span></h4>
+<p><span style="font-weight: 400;"><strong><img src="./Installation et configuration de son environnement de travail - Nellapp_files/d8cbfc1e-4191-4d17-aac6-60165455748b.png" width="25"/></strong>Créer le fichier </span><span style="font-weight: 400; color: #008000;">docker-compose.yml</span></p>
+<div class="p-3 mb-2 bg-dark text-white"><span style="font-weight: 400;">version: '3.8'</span></div>
+<div class="p-3 mb-2 bg-dark text-white"><span style="font-weight: 400;">services:  <br/></span><span style="font-weight: 400;">  web:<br/></span><span style="font-weight: 400;">    image: python:3.9-slim # Utilise l'image légère de Python<br/></span><span style="font-weight: 400;">    working_dir: /usr/src/app<br/></span><span style="font-weight: 400;">    volumes:<br/>      - ./html:/usr/src/app # Monte vos fichiers locaux<br/>    command: python -m http.server 8080 # Lance un serveur HTTP sur le port 8080<br/>    ports:<br/>      - "8080:8080"<br/>    networks:<br/>      - app-network</span></div>
+<div class="p-3 mb-2 bg-dark text-white"><span style="font-weight: 400;">  database: <br/></span><span style="font-weight: 400;">    image: mysql:5.7<br/></span><span style="font-weight: 400;">    environment:<br/></span><span style="font-weight: 400;">      MYSQL_ROOT_PASSWORD: rootpass<br/></span><span style="font-weight: 400;">      MYSQL_DATABASE: exampledb<br/></span><span style="font-weight: 400;">      MYSQL_USER: user<br/></span><span style="font-weight: 400;">      MYSQL_PASSWORD: userpass<br/></span><span style="font-weight: 400;">    ports:<br/></span><span style="font-weight: 400;">      - "3306:3306"<br/></span><span style="font-weight: 400;">    networks:<br/></span><span style="font-weight: 400;">     - app-network</span></div>
+<div class="p-3 mb-2 bg-dark text-white"><span style="font-weight: 400;">networks: <br/></span><span style="font-weight: 400;">  app-network:<br/></span><span style="font-weight: 400;">    driver: bridge</span></div>
+<h4 style="text-align: justify;"><span style="font-size: 12pt;"><strong>Explications :</strong></span></h4>
+<ul style="text-align: justify;">
+<li aria-level="1">
+<h4><span style="font-size: 12pt;"><strong><span style="font-weight: 400; color: #008000;">web</span><span style="font-weight: 400;"> : Utilise l’image officielle Python pour servir les fichiers dans le dossier </span><span style="font-weight: 400; color: #008000;">html</span><span style="font-weight: 400;">.</span></strong></span></h4>
+</li>
+<li aria-level="1">
+<h4><span style="font-size: 12pt;"><span style="font-weight: 400;">Command : La commande </span><span style="font-weight: 400; color: #008000;">python -m http.server 8080</span><span style="font-weight: 400;"> démarre un serveur HTTP basique.</span></span></h4>
+</li>
+</ul>
+<p style="text-align: justify;"><span style="font-weight: 400;">Docker Compose simplifie la gestion des applications multiconteneurs en fournissant une méthodologie claire et structurée pour définir et déployer vos services. En suivant ce chapitre, vous êtes prêt à créer des environnements complexes avec plusieurs conteneurs interconnectés.</span></p></div>
+<div class="mt-5 chapter-questions-separator"></div>
+<div class="mt-5" id="forum-messages">
+<div class="font-weight-bold font-size-16px mb-4">Questions / Réponses (0)</div>
+<div>Aucune question concernant ce cours.</div>
+</div>
+</div>
+<div class="col-3 p-0 d-none d-md-block">
+<div class="dropdown-div w-100">
+<div class="dropdown-item-to-hover font-weight-bold d-flex justify-content-between align-items-center module-menu">
+<div>Module : Introduction à l'informatique</div>
+<i class="fas fa-chevron-down"></i>
+</div>
+<div class="dropdown-content">
+<a class="dropdown-content-item font-weight-bold w-100" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/2b6a41ad-354a-11e9-8180-00163e87308f" style="color: #212529;padding: 8px 10px 4px 10px;">
+                        - Programme et dossier professionnel
+                    </a>
+<a class="dropdown-content-item font-weight-bold w-100" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/6b4620c2-a733-11ea-b7d2-0242ac1c0004" style="color: #212529;padding: 4px 10px;">
+                        - Méthodologie examen écrit et oral DWWM
+                    </a>
+<a class="dropdown-content-item font-weight-bold w-100" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/ac103761-38e8-11e9-8180-00163e87308f" style="color: #212529;padding: 4px 10px;">
+                        - Gestion, organisation et planification
+                    </a>
+<a class="dropdown-content-item font-weight-bold w-100" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/862b900f-9f5f-11ea-b7d2-0242ac1c0004" style="color: #212529;padding: 4px 10px;">
+                        - Droit informatique (IT)
+                    </a>
+<a class="dropdown-content-item font-weight-bold w-100" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002" style="color: #212529;padding: 4px 10px;color: #4050B5;background-color: rgba(64, 80, 181, 0.11);">
+                        - Introduction à l'informatique
+                    </a>
+<a class="dropdown-content-item font-weight-bold w-100" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/1fd29c81-9f63-11ea-b7d2-0242ac1c0004" style="color: #212529;padding: 4px 10px;">
+                        - Interface
+                    </a>
+<a class="dropdown-content-item font-weight-bold w-100" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/f4a111d6-1cca-11ea-a659-0242ac180002" style="color: #212529;padding: 4px 10px;">
+                        - Les bases HTML CSS
+                    </a>
+<a class="dropdown-content-item font-weight-bold w-100" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/3e671911-bf66-11ea-8d8a-0242ac1c0003" style="color: #212529;padding: 4px 10px;">
+                        - HTML CSS Avancée
+                    </a>
+<a class="dropdown-content-item font-weight-bold w-100" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/fc6c94d7-a733-11ea-b7d2-0242ac1c0004" style="color: #212529;padding: 4px 10px;">
+                        - CMS (Système de gestion de contenu)
+                    </a>
+<a class="dropdown-content-item font-weight-bold w-100" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/0ee6af60-9f64-11ea-b7d2-0242ac1c0004" style="color: #212529;padding: 4px 10px;">
+                        - Interface graphiste
+                    </a>
+<a class="dropdown-content-item font-weight-bold w-100" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/abeb224b-eae5-11ef-97f0-0242c0a83003" style="color: #212529;padding: 4px 10px;">
+                        - Design et concepts
+                    </a>
+<a class="dropdown-content-item font-weight-bold w-100" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/edf34519-eae5-11ef-97f0-0242c0a83003" style="color: #212529;padding: 4px 10px;">
+                        - Graphisme et design
+                    </a>
+<a class="dropdown-content-item font-weight-bold w-100" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/8776c9a7-9f64-11ea-b7d2-0242ac1c0004" style="color: #212529;padding: 4px 10px;">
+                        - Introduction programmation
+                    </a>
+<a class="dropdown-content-item font-weight-bold w-100" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/0cb59ac5-9f65-11ea-b7d2-0242ac1c0004" style="color: #212529;padding: 4px 10px;">
+                        - Algorithmique
+                    </a>
+<a class="dropdown-content-item font-weight-bold w-100" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/df2d0984-a72c-11ea-b7d2-0242ac1c0004" style="color: #212529;padding: 4px 10px;">
+                        - JavaScript bases
+                    </a>
+<a class="dropdown-content-item font-weight-bold w-100" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/832602bb-9f65-11ea-b7d2-0242ac1c0004" style="color: #212529;padding: 4px 10px;">
+                        - Angular
+                    </a>
+<a class="dropdown-content-item font-weight-bold w-100" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/4b5ccb23-eae9-11ef-97f0-0242c0a83003" style="color: #212529;padding: 4px 10px;">
+                        - Écosystème JavaScript : Node, React et Vue
+                    </a>
+<a class="dropdown-content-item font-weight-bold w-100" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/4b5dfdfe-eae9-11ef-97f0-0242c0a83003" style="color: #212529;padding: 4px 10px;">
+                        - Electron JS
+                    </a>
+<a class="dropdown-content-item font-weight-bold w-100" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/4b5f2f2d-eae9-11ef-97f0-0242c0a83003" style="color: #212529;padding: 4px 10px;">
+                        - Révision JS
+                    </a>
+<a class="dropdown-content-item font-weight-bold w-100" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/ebc73dc0-bf66-11ea-8d8a-0242ac1c0003" style="color: #212529;padding: 4px 10px;">
+                        - Bases de données
+                    </a>
+<a class="dropdown-content-item font-weight-bold w-100" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/056c737b-1f56-11f0-831e-0242c0a8e007" style="color: #212529;padding: 4px 10px;">
+                        - SQL et NoSQL (Développer des composants d’accès aux données )
+                    </a>
+<a class="dropdown-content-item font-weight-bold w-100" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/b0dcf43a-eaea-11ef-97f0-0242c0a83003" style="color: #212529;padding: 4px 10px;">
+                        - SQL et NoSQL avancé
+                    </a>
+<a class="dropdown-content-item font-weight-bold w-100" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/c01228a9-f3a4-11ef-85fe-0242c0a83006" style="color: #212529;padding: 4px 10px;">
+                        - Rappel PHP
+                    </a>
+<a class="dropdown-content-item font-weight-bold w-100" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/129ab770-a72d-11ea-b7d2-0242ac1c0004" style="color: #212529;padding: 4px 10px;">
+                        - PHP
+                    </a>
+<a class="dropdown-content-item font-weight-bold w-100" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/500ea325-9f66-11ea-b7d2-0242ac1c0004" style="color: #212529;padding: 4px 10px;">
+                        - PHP Avancé
+                    </a>
+<a class="dropdown-content-item font-weight-bold w-100" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/ec28595e-eaea-11ef-97f0-0242c0a83003" style="color: #212529;padding: 4px 10px;">
+                        - Framework Back-End
+                    </a>
+<a class="dropdown-content-item font-weight-bold w-100" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/c01d254c-f3a4-11ef-85fe-0242c0a83006" style="color: #212529;padding: 4px 10px;">
+                        - Déploiement
+                    </a>
+<a class="dropdown-content-item font-weight-bold w-100" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/69c806bf-a734-11ea-b7d2-0242ac1c0004" style="color: #212529;padding: 4px 10px;">
+                        - Symfony
+                    </a>
+<a class="dropdown-content-item font-weight-bold w-100" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/b8ff93d4-a734-11ea-b7d2-0242ac1c0004" style="color: #212529;padding: 4px 10px;">
+                        - Culture scientifique les bases
+                    </a>
+<a class="dropdown-content-item font-weight-bold w-100" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/dee484ea-a734-11ea-b7d2-0242ac1c0004" style="color: #212529;padding: 4px 10px;">
+                        - Culture scientifique Approfondie
+                    </a>
+<a class="dropdown-content-item font-weight-bold w-100" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/7d64443b-3211-11ea-a659-0242ac180002" style="color: #212529;padding: 4px 10px;">
+                        - Anglais - Les bases
+                    </a>
+<a class="dropdown-content-item font-weight-bold w-100" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/e5b8e3ee-bb6e-11ea-8d8a-0242ac1c0003" style="color: #212529;padding: 4px 10px;">
+                        - Anglais - Oral
+                    </a>
+<a class="dropdown-content-item font-weight-bold w-100" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/641541c1-3382-11e9-8180-00163e87308f" style="color: #212529;padding: 4px 10px;">
+                        - Technique de recherche d'emploi
+                    </a>
+<a class="dropdown-content-item font-weight-bold w-100" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/696d722e-7564-11ed-a9f8-0242c0a8a005" style="color: #212529;padding: 4px 10px;">
+                        - Etre citoyen.ne et vivre sa citoyenneté en France
+                    </a>
+<a class="dropdown-content-item font-weight-bold w-100" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/8ca72999-bf67-11ea-8d8a-0242ac1c0003" style="color: #212529;padding: 4px 10px;">
+                        - Projet tutoré DWWM
+                    </a>
+<a class="dropdown-content-item font-weight-bold w-100" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/ab5173a4-bf67-11ea-8d8a-0242ac1c0003" style="color: #212529;padding: 4px 10px;">
+                        - Evaluations et corrections DWWM
+                    </a>
+</div>
+</div>
+<div class="accordion-nellapp accordion-style">
+<div class="accordion-nellapp-header" id="headinga36e5a84-1cc9-11ea-a659-0242ac180002">
+<h5 class="mb-0">
+<button aria-controls="collapsea36e5a84-1cc9-11ea-a659-0242ac180002" aria-expanded="false" class="btn-nellapp-accordion btn-nellapp-accordion-style" data-target="#collapsea36e5a84-1cc9-11ea-a659-0242ac180002" data-toggle="collapse">
+<div class="d-flex justify-content-between align-items-center w-100 line-style">
+<div class="progress-circle">
+<div class="c100 p0 small green mr-3 me-3 font-size-20">
+<div class="slice">
+<div class="bar"></div>
+<div class="fill"></div>
+</div>
+</div>
+</div>
+<div class="d-flex justify-content-between align-items-center w-100">
+<div class="lesson-name">
+<span>Introduction matériels et systèmes d'exploitations</span>
+</div>
+<img alt="Open courses module" class="add-style" src="./Installation et configuration de son environnement de travail - Nellapp_files/icon-add.9a5bdffc.svg"/>
+</div>
+</div>
+</button>
+</h5>
+</div>
+<div class="collapse" id="collapsea36e5a84-1cc9-11ea-a659-0242ac180002" style="border-top: 1px solid #dee2e6">
+<div class="card-body padding-075">
+<ul class="lesson-list p-0 m-0">
+<li class="progress-list">
+<div class="d-flex justify-content-center align-items-center ptb-5px w-100">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/a36e5a84-1cc9-11ea-a659-0242ac180002">Sommaire</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex justify-content-center align-items-center ptb-5px w-100">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/a36e5a84-1cc9-11ea-a659-0242ac180002/chapter/121677">Introduction aux environnements de développement</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex justify-content-center align-items-center ptb-5px w-100">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/a36e5a84-1cc9-11ea-a659-0242ac180002/chapter/121679">Découverte de Visual Studio Code</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex justify-content-center align-items-center ptb-5px w-100">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/a36e5a84-1cc9-11ea-a659-0242ac180002/chapter/121681">Découverte de Docker</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex justify-content-center align-items-center ptb-5px w-100">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/a36e5a84-1cc9-11ea-a659-0242ac180002/chapter/121683">Découverte de VAGRANT</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex justify-content-center align-items-center ptb-5px w-100">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/a36e5a84-1cc9-11ea-a659-0242ac180002/chapter/121685">Découverte des serveurs locaux (XAMPP, WAMP, MAMP)</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex justify-content-center align-items-center ptb-5px w-100">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/a36e5a84-1cc9-11ea-a659-0242ac180002/chapter/121687">Découverte des outils de gestion de versions (GIT)</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex justify-content-center align-items-center ptb-5px w-100">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/a36e5a84-1cc9-11ea-a659-0242ac180002/chapter/121689">Découverte de NODE.JS</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex justify-content-center align-items-center ptb-5px w-100">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/a36e5a84-1cc9-11ea-a659-0242ac180002/chapter/121691">POINT FOCUS :  Découverte des conteneurs multi-services avec Docker</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex justify-content-center align-items-center ptb-5px w-100">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/a36e5a84-1cc9-11ea-a659-0242ac180002/chapter/121693">EXERCICE : ÉVALUATION DES CONNAISSANCES THÉORIQUES</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex justify-content-center align-items-center ptb-5px w-100">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/a36e5a84-1cc9-11ea-a659-0242ac180002/chapter/121695">CORRECTION</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex justify-content-center align-items-center ptb-5px w-100">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/a36e5a84-1cc9-11ea-a659-0242ac180002/exercise/fee8cb29-d1b8-11ef-9ab9-0242c0a83005">QCM : "INTRODUCTION MATÉRIELS ET SYSTÈMES D'EXPLOITATION"</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex justify-content-center align-items-center ptb-5px w-100">
+<div class="circle-icon-done review">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/a36e5a84-1cc9-11ea-a659-0242ac180002/review">Donnez votre avis !</a>
+</div>
+</li>
+</ul>
+</div>
+</div>
+<div class="accordion-nellapp-header" id="headingc9baeb70-1cc9-11ea-a659-0242ac180002" style="border-top: 1px solid #dee2e6">
+<h5 class="mb-0">
+<button aria-controls="collapsec9baeb70-1cc9-11ea-a659-0242ac180002" aria-expanded="true" class="btn-nellapp-accordion btn-nellapp-accordion-style" data-target="#collapsec9baeb70-1cc9-11ea-a659-0242ac180002" data-toggle="collapse">
+<div class="d-flex justify-content-between align-items-center w-100 line-style">
+<div class="progress-circle">
+<div class="c100 p0 small green mr-3 me-3 font-size-20">
+<div class="slice">
+<div class="bar"></div>
+<div class="fill"></div>
+</div>
+</div>
+</div>
+<div class="d-flex justify-content-between align-items-center w-100">
+<div class="lesson-name">
+<span>Installation et configuration de son environnement de travail</span>
+</div>
+<img alt="Open courses module" class="add-style" src="./Installation et configuration de son environnement de travail - Nellapp_files/icon-add.9a5bdffc.svg"/>
+</div>
+</div>
+</button>
+</h5>
+</div>
+<div class="collapse show" id="collapsec9baeb70-1cc9-11ea-a659-0242ac180002" style="border-top: 1px solid #dee2e6">
+<div class="card-body padding-075">
+<ul class="lesson-list p-0 m-0">
+<li class="progress-list">
+<div class="d-flex justify-content-center align-items-center ptb-5px w-100">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/c9baeb70-1cc9-11ea-a659-0242ac180002">Sommaire</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex justify-content-center align-items-center ptb-5px w-100">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/c9baeb70-1cc9-11ea-a659-0242ac180002/chapter/125799">Installation et configuration de Visual Studio Code</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex justify-content-center align-items-center ptb-5px w-100">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/c9baeb70-1cc9-11ea-a659-0242ac180002/chapter/125801">Installation de Docker sur différentes plateformes</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex justify-content-center align-items-center ptb-5px w-100">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item active" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/c9baeb70-1cc9-11ea-a659-0242ac180002/chapter/125803">Configuration de Docker Compose</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex justify-content-center align-items-center ptb-5px w-100">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/c9baeb70-1cc9-11ea-a659-0242ac180002/chapter/125805">Installation et configuration de Vagrant</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex justify-content-center align-items-center ptb-5px w-100">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/c9baeb70-1cc9-11ea-a659-0242ac180002/chapter/125807">Configuration réseau avec Vagrant</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex justify-content-center align-items-center ptb-5px w-100">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/c9baeb70-1cc9-11ea-a659-0242ac180002/chapter/125809">Installation et configuration de XAMPP ou WAMP</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex justify-content-center align-items-center ptb-5px w-100">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/c9baeb70-1cc9-11ea-a659-0242ac180002/chapter/125811">Installation et configuration de GIT</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex justify-content-center align-items-center ptb-5px w-100">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/c9baeb70-1cc9-11ea-a659-0242ac180002/chapter/125813">Installation et configuration de NODE.JS</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex justify-content-center align-items-center ptb-5px w-100">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/c9baeb70-1cc9-11ea-a659-0242ac180002/chapter/125815">Installation et configuration de TypeScript</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex justify-content-center align-items-center ptb-5px w-100">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/c9baeb70-1cc9-11ea-a659-0242ac180002/chapter/125817">Installation et configuration de SCSS/SASS</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex justify-content-center align-items-center ptb-5px w-100">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/c9baeb70-1cc9-11ea-a659-0242ac180002/chapter/125819">Conclusion</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex justify-content-center align-items-center ptb-5px w-100">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/c9baeb70-1cc9-11ea-a659-0242ac180002/chapter/125821">Exercices</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex justify-content-center align-items-center ptb-5px w-100">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/c9baeb70-1cc9-11ea-a659-0242ac180002/chapter/125823">Corrections des exercices</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex justify-content-center align-items-center ptb-5px w-100">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/c9baeb70-1cc9-11ea-a659-0242ac180002/exercise/36aa9de7-d324-11ef-9ab9-0242c0a83005">QCM</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex justify-content-center align-items-center ptb-5px w-100">
+<div class="circle-icon-done review">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/c9baeb70-1cc9-11ea-a659-0242ac180002/review">Donnez votre avis !</a>
+</div>
+</li>
+</ul>
+</div>
+</div>
+<div class="accordion-nellapp-header" id="headingdf10a40c-1cc9-11ea-a659-0242ac180002" style="border-top: 1px solid #dee2e6">
+<h5 class="mb-0">
+<button aria-controls="collapsedf10a40c-1cc9-11ea-a659-0242ac180002" aria-expanded="false" class="btn-nellapp-accordion btn-nellapp-accordion-style" data-target="#collapsedf10a40c-1cc9-11ea-a659-0242ac180002" data-toggle="collapse">
+<div class="d-flex justify-content-between align-items-center w-100 line-style">
+<div class="progress-circle">
+<div class="c100 p0 small green mr-3 me-3 font-size-20">
+<div class="slice">
+<div class="bar"></div>
+<div class="fill"></div>
+</div>
+</div>
+</div>
+<div class="d-flex justify-content-between align-items-center w-100">
+<div class="lesson-name">
+<span>Création et gestion de son environnement de travail</span>
+</div>
+<img alt="Open courses module" class="add-style" src="./Installation et configuration de son environnement de travail - Nellapp_files/icon-add.9a5bdffc.svg"/>
+</div>
+</div>
+</button>
+</h5>
+</div>
+<div class="collapse" id="collapsedf10a40c-1cc9-11ea-a659-0242ac180002" style="border-top: 1px solid #dee2e6">
+<div class="card-body padding-075">
+<ul class="lesson-list p-0 m-0">
+<li class="progress-list">
+<div class="d-flex justify-content-center align-items-center ptb-5px w-100">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/df10a40c-1cc9-11ea-a659-0242ac180002">Sommaire</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex justify-content-center align-items-center ptb-5px w-100">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/df10a40c-1cc9-11ea-a659-0242ac180002/chapter/125825">Utilisation des extensions dans Visual Studio Code</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex justify-content-center align-items-center ptb-5px w-100">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/df10a40c-1cc9-11ea-a659-0242ac180002/chapter/125887">Création et gestion des conteneurs Docker</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex justify-content-center align-items-center ptb-5px w-100">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/df10a40c-1cc9-11ea-a659-0242ac180002/chapter/125889">Création de machines virtuelles avec VAGRANT</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex justify-content-center align-items-center ptb-5px w-100">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/df10a40c-1cc9-11ea-a659-0242ac180002/chapter/125891">Gestion des bases de données locales avec XAMPP ou WAMP</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex justify-content-center align-items-center ptb-5px w-100">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/df10a40c-1cc9-11ea-a659-0242ac180002/chapter/126206">Création et gestion de branches GIT</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex justify-content-center align-items-center ptb-5px w-100">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/df10a40c-1cc9-11ea-a659-0242ac180002/chapter/126251">Gestion des packages avec NPM</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex justify-content-center align-items-center ptb-5px w-100">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/df10a40c-1cc9-11ea-a659-0242ac180002/chapter/126253">Création de fichiers de configuration TypeScript</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex justify-content-center align-items-center ptb-5px w-100">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/df10a40c-1cc9-11ea-a659-0242ac180002/chapter/126255">Test de compatibilité entre outils</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex justify-content-center align-items-center ptb-5px w-100">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/df10a40c-1cc9-11ea-a659-0242ac180002/chapter/126257">Optimisation des performances des environnements locaux</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex justify-content-center align-items-center ptb-5px w-100">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/df10a40c-1cc9-11ea-a659-0242ac180002/chapter/126259">Conclusion</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex justify-content-center align-items-center ptb-5px w-100">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/df10a40c-1cc9-11ea-a659-0242ac180002/chapter/126261">Exercices</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex justify-content-center align-items-center ptb-5px w-100">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/df10a40c-1cc9-11ea-a659-0242ac180002/chapter/126263">Corrections des exercices</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex justify-content-center align-items-center ptb-5px w-100">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/df10a40c-1cc9-11ea-a659-0242ac180002/exercise/64ba7840-d35c-11ef-9ab9-0242c0a83005">QCM</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex justify-content-center align-items-center ptb-5px w-100">
+<div class="circle-icon-done review">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/df10a40c-1cc9-11ea-a659-0242ac180002/review">Donnez votre avis !</a>
+</div>
+</li>
+</ul>
+</div>
+</div>
+<div class="accordion-nellapp-header" id="headinga42c0bf0-c82b-11ea-8d8a-0242ac1c0003" style="border-top: 1px solid #dee2e6">
+<h5 class="mb-0">
+<button aria-controls="collapsea42c0bf0-c82b-11ea-8d8a-0242ac1c0003" aria-expanded="false" class="btn-nellapp-accordion btn-nellapp-accordion-style" data-target="#collapsea42c0bf0-c82b-11ea-8d8a-0242ac1c0003" data-toggle="collapse">
+<div class="d-flex justify-content-between align-items-center w-100 line-style">
+<div class="progress-circle">
+<div class="c100 p0 small green mr-3 me-3 font-size-20">
+<div class="slice">
+<div class="bar"></div>
+<div class="fill"></div>
+</div>
+</div>
+</div>
+<div class="d-flex justify-content-between align-items-center w-100">
+<div class="lesson-name">
+<span>Introduction sécurité informatique et réseau</span>
+</div>
+<img alt="Open courses module" class="add-style" src="./Installation et configuration de son environnement de travail - Nellapp_files/icon-add.9a5bdffc.svg"/>
+</div>
+</div>
+</button>
+</h5>
+</div>
+<div class="collapse" id="collapsea42c0bf0-c82b-11ea-8d8a-0242ac1c0003" style="border-top: 1px solid #dee2e6">
+<div class="card-body padding-075">
+<ul class="lesson-list p-0 m-0">
+<li class="progress-list">
+<div class="d-flex justify-content-center align-items-center ptb-5px w-100">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/a42c0bf0-c82b-11ea-8d8a-0242ac1c0003">Sommaire</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex justify-content-center align-items-center ptb-5px w-100">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/a42c0bf0-c82b-11ea-8d8a-0242ac1c0003/chapter/127440">Principes fondamentaux de la sécurité informatique</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex justify-content-center align-items-center ptb-5px w-100">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/a42c0bf0-c82b-11ea-8d8a-0242ac1c0003/chapter/127442">Introduction aux réseaux informatique</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex justify-content-center align-items-center ptb-5px w-100">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/a42c0bf0-c82b-11ea-8d8a-0242ac1c0003/chapter/127444">Notions de base en cryptographie</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex justify-content-center align-items-center ptb-5px w-100">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/a42c0bf0-c82b-11ea-8d8a-0242ac1c0003/chapter/127446">Les principales vulnérabilités et attaques réseau</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex justify-content-center align-items-center ptb-5px w-100">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/a42c0bf0-c82b-11ea-8d8a-0242ac1c0003/chapter/127448">Introduction aux outils de sécurité</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex justify-content-center align-items-center ptb-5px w-100">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/a42c0bf0-c82b-11ea-8d8a-0242ac1c0003/chapter/127450">Configuration de base pour sécuriser un réseau local</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex justify-content-center align-items-center ptb-5px w-100">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/a42c0bf0-c82b-11ea-8d8a-0242ac1c0003/chapter/127452">Introduction à TypeScript</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex justify-content-center align-items-center ptb-5px w-100">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/a42c0bf0-c82b-11ea-8d8a-0242ac1c0003/chapter/127454">Conclusion</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex justify-content-center align-items-center ptb-5px w-100">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/a42c0bf0-c82b-11ea-8d8a-0242ac1c0003/chapter/127456">Exercices</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex justify-content-center align-items-center ptb-5px w-100">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/a42c0bf0-c82b-11ea-8d8a-0242ac1c0003/chapter/127458">Correction des exercices</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex justify-content-center align-items-center ptb-5px w-100">
+<div class="circle-icon-done">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/a42c0bf0-c82b-11ea-8d8a-0242ac1c0003/exercise/630835fc-d415-11ef-9ab9-0242c0a83005">QCM</a>
+</div>
+</li>
+<li class="progress-list">
+<div class="d-flex justify-content-center align-items-center ptb-5px w-100">
+<div class="circle-icon-done review">
+</div>
+<a class="w-100 menu-lesson-item" href="https://e-learning.nellapp.com/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/a42c0bf0-c82b-11ea-8d8a-0242ac1c0003/review">Donnez votre avis !</a>
+</div>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="container">
+</div>
+</div>
+<footer class="footer">
+<img alt="" class="top-footer-image" src="./Installation et configuration de son environnement de travail - Nellapp_files/top-footer.de09c877.svg"/>
+<div class="container">
+<div class="row text-center">
+<div class="col">
+<a class="nav-link" href="https://e-learning.nellapp.com/mentions-legales">
+                        Mentions Légales
+                    </a>
+</div>
+<div class="col">
+<a class="nav-link" href="https://e-learning.nellapp.com/conditions-generales-dutilisation">
+                        Conditions générales d'utilisation
+                    </a>
+</div>
+<div class="col">
+<a class="nav-link" href="https://e-learning.nellapp.com/conditions-generales-de-vente">
+                        Conditions Générales de Vente
+                    </a>
+</div>
+<div class="col">
+<a class="nav-link" href="https://e-learning.nellapp.com/manager/channel/e231122f-1f18-11e9-8180-00163e87308f/training/4c3707b4-1ccb-11ea-a659-0242ac180002/module/36e29d72-1cca-11ea-a659-0242ac180002/lesson/c9baeb70-1cc9-11ea-a659-0242ac180002/chapter/125803#" id="gdpr-open">
+                    Gérer mes cookies
+                </a>
+</div>
+<div class="col">
+<a class="nav-link" href="https://e-learning.nellapp.com/">
+<img alt="Nellapp" class="logo-brand m-0" src="./Installation et configuration de son environnement de travail - Nellapp_files/nellapp-login-register.083c8372.svg"/>
+</a>
+</div>
+</div>
+</div>
+</footer>
+<div class="gdpr-module" id="gdpr-module">
+<div>
+<div class="gdpr-module-dialog">
+<div class="gdpr-module-content">
+<div class="gdpr-module-title">
+<img alt="" src="./Installation et configuration de son environnement de travail - Nellapp_files/cookie.4f241fb4.png"/>
+<h2>Acceptez-vous nos cookies?</h2>
+</div>
+<p>Afin d'analyser le trafic de notre site Web, activer les fonctionnalités liées aux réseaux sociaux, et vous proposer un contenu personnalisé, nous avons besoin que vous acceptiez que les cookies soient placés par votre navigateur. Cela impliquera le traitement de vos informations personnelles, y compris votre adresse IP et votre comportement de navigation. Pour plus d'informations, veuillez consulter notre Politique de cookies. Pour modifier vos préférences ou rejeter tous les cookies fonctionnels sauf ceux nécessaires, veuillez cliquer sur <strong>«Configurer les préférences»</strong>.</p>
+<div class="gdpr-module-actions">
+<button class="config-button" id="config-button">Configurer les préférences</button>
+<button class="refuse-btn" id="refuse-gdpr">Je refuse tous les cookies</button>
+<button class="accept-btn" id="accept-btn">J'accepte tous les cookies</button>
+</div>
+<div class="trackers-choices">
+<div>
+<div class="choices">
+<div class="item" id="analytics-checkbox">
+<label class="switch">
+<input type="checkbox"/>
+<span class="slider round"></span>
+</label>
+<span class="tracker-name">Analytics</span>
+</div>
+</div>
+<div class="validate">
+<button class="accept-btn" id="valid-config-gdpr">Valider</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+<!-- Modal -->
+<script async="" id="www-widgetapi-script" src="./Installation et configuration de son environnement de travail - Nellapp_files/www-widgetapi.js" type="text/javascript"></script><script id="qq-template" type="text/template">
+    <div class="qq-uploader-selector qq-uploader" qq-drop-area-text="Glisser-déposer les fichiers ici">
+        <div class="qq-total-progress-bar-container-selector qq-total-progress-bar-container">
+            <div role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"
+                 class="qq-total-progress-bar-selector qq-progress-bar qq-total-progress-bar"></div>
+        </div>
+
+        <div class="qq-upload-drop-area-selector qq-upload-drop-area" qq-hide-dropzone>
+            <span class="qq-upload-drop-area-text-selector"></span>
+        </div>
+
+        <div class="qq-upload-button-selector qq-upload-button">
+            <div>Envoyer un fichier</div>
+        </div>
+
+        <span class="qq-drop-processing-selector qq-drop-processing">
+                <span>Envoi en cours...</span>
+                <span class="qq-drop-processing-spinner-selector qq-drop-processing-spinner"></span>
+            </span>
+
+        <ul class="qq-upload-list-selector qq-upload-list" aria-live="polite" aria-relevant="additions removals">
+            <li>
+                <div class="qq-progress-bar-container-selector">
+                    <div role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100" class="qq-progress-bar-selector qq-progress-bar"></div>
+                </div>
+
+                <span class="qq-upload-spinner-selector qq-upload-spinner"></span>
+                <img class="qq-thumbnail-selector" qq-max-size="100" qq-server-scale>
+                <span class="qq-upload-file-selector qq-upload-file"></span>
+                <span class="qq-edit-filename-icon-selector qq-edit-filename-icon" aria-label="Edit filename"></span>
+                <input class="qq-edit-filename-selector qq-edit-filename" tabindex="0" type="text">
+                <span class="qq-upload-size-selector qq-upload-size"></span>
+                <button type="button" class="qq-btn qq-upload-cancel-selector qq-upload-cancel">Annuler</button>
+                <button type="button" class="qq-btn qq-upload-retry-selector qq-upload-retry">Réessayer</button>
+                <button type="button" class="qq-btn qq-upload-delete-selector qq-upload-delete">Supprimer</button>
+                <span role="status" class="qq-upload-status-text-selector qq-upload-status-text"></span>
+            </li>
+        </ul>
+
+        <dialog class="qq-alert-dialog-selector">
+            <div class="qq-dialog-message-selector"></div>
+
+            <div class="qq-dialog-buttons">
+                <button type="button" class="qq-cancel-button-selector">Fermer</button>
+            </div>
+        </dialog>
+
+        <dialog class="qq-confirm-dialog-selector">
+            <div class="qq-dialog-message-selector"></div>
+
+            <div class="qq-dialog-buttons">
+                <button type="button" class="qq-cancel-button-selector">Non</button>
+                <button type="button" class="qq-ok-button-selector">Oui</button>
+            </div>
+        </dialog>
+
+        <dialog class="qq-prompt-dialog-selector">
+            <div class="qq-dialog-message-selector"></div>
+
+            <input type="text">
+
+            <div class="qq-dialog-buttons">
+                <button type="button" class="qq-cancel-button-selector">Annuler</button>
+                <button type="button" class="qq-ok-button-selector">Ok</button>
+            </div>
+        </dialog>
+    </div>
+</script>
+<script>
+        var contentStyle = '/build/content/styles.css';
+    </script>
+<script src="./Installation et configuration de son environnement de travail - Nellapp_files/tinymce.min.js"></script>
+<script crossorigin="anonymous" defer="" integrity="sha384-/vdtBtp7t0+q5hhOsvC6xoohuUJ43noNM4or8QkRuFgY8RzGBcd49+HQx68vzk0Z" src="./Installation et configuration de son environnement de travail - Nellapp_files/scripts.2afab3a3.js"></script>
+<script crossorigin="anonymous" defer="" integrity="sha384-na7QwBHq5rfwmIGrCi6PmnloD9gWJjJ+5ZDAsxjThTefFudBI+8rwybN6LPrx+wh" src="./Installation et configuration de son environnement de travail - Nellapp_files/scripts.205a26b4.js"></script>
+<script src="./Installation et configuration de son environnement de travail - Nellapp_files/iframe_api"></script><div style="display: none;"></div><div id="snackbar-container"></div><script src="./Installation et configuration de son environnement de travail - Nellapp_files/js"></script><div aria-hidden="true" class="modal fade" id="modalMessage" role="dialog" style="font-family: 'Poppins'" tabindex="-1">
+<div class="modal-dialog modal-dialog-centered forum-message-modal" role="document">
+<div class="modal-content border-8">
+<div class="modal-header">
+<h5 class="modal-title title-main-modal-message question-title" style="font-size: 0.875rem;font-weight: bold;">
+                            Écrivez votre question
+                        </h5>
+<h5 class="modal-title title-main-modal-message response-title" style="display:none; font-size: 0.875rem; font-weight: bold">
+                            Message de : 
+                            <span class="span-response-title"></span>
+</h5>
+<button aria-label="Close" class="close" data-dismiss="modal" type="button">
+<span aria-hidden="true">×</span>
+</button>
+</div>
+<div class="modal-body" style="padding: 20px 24px 0px 24px;">
+<div id="modal-response-message"></div>
+<form method="post" name="forum_message_answer" novalidate="novalidate">
+<div class="p-0 form-group bmd-form-group">
+<textarea class="question-textarea-style form-control" id="forum_message_answer_content" name="forum_message_answer[content]" placeholder="Tapez votre message ici..." required="required"></textarea>
+</div>
+</form></div>
+<div class="modal-footer" style="padding:8px 24px 16px 24px;">
+<button class="btn-close-modale" data-dismiss="modal" type="button">Fermer</button>
+<button class="btn-valid-modale" type="submit">Poster</button>
+</div>
+<input id="forum_message_answer_parent-id" name="forum_message_answer[parent-id]" type="hidden"/><input id="forum_message_answer__token" name="forum_message_answer[_token]" type="hidden" value="178c0feeb4f.igi8x_gszxn2Iu9Zx8qoOe65-Ccx993tu-XkhPtmpCI.-DGFrpJ7rGmgY4ttrYKFVKfJtl8Bw62Fy4mKwYxf0nK_Mf6syGC8fYBorg"/>
+</div>
+</div>
+</div><div id="course-ai-chatbot-root"></div><script defer="True" src="/chatbot/chatbot.js"></script></body></html>

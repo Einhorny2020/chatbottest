@@ -1,0 +1,16 @@
+{
+  "name": "nellapp-course-chatbot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vercel dev",
+    "start": "vercel dev"
+  },
+  "dependencies": {
+    "openai": "^6.4.0"
+  },
+  "devDependencies": {
+    "vercel": "^49.0.0"
+  }
+}
